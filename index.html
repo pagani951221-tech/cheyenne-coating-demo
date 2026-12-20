@@ -242,7 +242,7 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
 .tone:has(input:focus-visible){outline:2px solid var(--org-t);outline-offset:2px}
 @media (hover:hover){.tone:hover i{transform:scale(1.12)}}
 .stagecar{position:relative;background:var(--stone);border-radius:2px;overflow:hidden;aspect-ratio:1/1}
-@media (min-width:900px){.stagecar{aspect-ratio:3/2}}
+@media (min-width:900px){.stagecar{aspect-ratio:3/2}.stagecar .shot[data-tone=white]{object-position:50% 100%}}
 .stagecar .shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .6s var(--ease),transform 1.2s var(--ease)}
 .info{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-top:20px;padding:18px 0;border-top:1px solid var(--ink)}
 .info>div{display:none}
@@ -484,7 +484,7 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
         <img class="shot" data-tone="berry" src="img/own/t-berry.webp" width="1000" height="1000" alt="冰莓粉改色犀牛皮的 Porsche 718 側面" loading="lazy" decoding="async">
         <img class="shot" data-tone="red" src="img/own/t-red.webp" width="1000" height="1000" alt="經典高貴紅改色膜的 VW Golf R 葉子板" loading="lazy" decoding="async">
         <img class="shot" data-tone="grey" src="img/own/t-grey.webp" width="1000" height="1000" alt="尊爵灰改色膜的 VW Tiguan R 車頭" loading="lazy" decoding="async">
-        <img class="shot" data-tone="white" src="img/own/t-white.webp" width="1000" height="1000" alt="水晶白改色犀牛皮的 Benz GLC300 車門與後照鏡" loading="lazy" decoding="async">
+        <img class="shot" data-tone="white" src="img/own/t-white.webp" width="1000" height="1000" alt="水晶白改色犀牛皮的 Benz GLC300 車尾，停在橙巖的施工區" loading="lazy" decoding="async">
       </div>
       <div class="info" aria-live="polite">
         <div class="pane" data-tone="blue"><div><h3>溢彩藍</h3><p>做過的車：Tesla Model Y（改色膜）</p><p class="hex num">取樣 #9DB8C8・霧面帶幻彩</p><button class="btn" type="button" data-msg="我想做溢彩藍改色膜（看過你們做的 Tesla Model Y）">把「我想做溢彩藍改色膜」放進估價訊息</button></div></div>
