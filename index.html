@@ -241,21 +241,12 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
 .tone:has(input:checked) i{transform:scale(1.12);box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--ink),inset 0 12px 12px -8px rgba(255,255,255,.75)}
 .tone:has(input:focus-visible){outline:2px solid var(--org-t);outline-offset:2px}
 @media (hover:hover){.tone:hover i{transform:scale(1.12)}}
-.stagecar{position:relative;background:linear-gradient(#E9E4DC,#F4F1EC 62%,#E2DCD2 62.2%,#EAE5DD);border-radius:2px;overflow:hidden;aspect-ratio:16/9}
-.stagecar::before{content:"";position:absolute;left:4%;right:4%;top:-2%;height:46%;background:linear-gradient(90deg,#6E6A64 0 1.4%,transparent 1.4%) 0 0/12.5% 100%,linear-gradient(#6E6A64 0 4%,transparent 4%) 0 0/100% 25%,linear-gradient(#FFFFFF,#F2F0EC);transform:perspective(520px) rotateX(62deg);transform-origin:50% 0;opacity:.9;box-shadow:0 0 60px 10px rgba(255,255,255,.8)}
-.stagecar::after{content:"";position:absolute;left:0;right:0;top:0;height:30%;background:linear-gradient(rgba(233,228,220,0),rgba(233,228,220,0) 40%,#ECE7E0)}
-.stagecar .lab{position:absolute;z-index:1;left:18px;bottom:16px;font:600 14px/1 var(--lat);letter-spacing:.2em;color:var(--soft)}
-.car{position:absolute;left:3%;right:3%;bottom:6%;width:94%;height:auto}
-.car .paint{fill:var(--c);transition:--c .9s var(--ease)}
-.car .gl{opacity:var(--gloss);transition:--gloss .9s var(--ease)}
-.car .iri{opacity:var(--iri);transition:--iri .9s var(--ease);mix-blend-mode:soft-light}
-.car .sweep{transform:translateX(-1200px)}
-.car.go .sweep{animation:sweep 1.3s var(--ease)}
-@keyframes sweep{from{transform:translateX(-700px)}to{transform:translateX(1200px)}}
+.stagecar{position:relative;background:var(--stone);border-radius:2px;overflow:hidden;aspect-ratio:1/1}
+@media (min-width:900px){.stagecar{aspect-ratio:3/2}}
+.stagecar .shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .6s var(--ease),transform 1.2s var(--ease)}
 .info{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-top:20px;padding:18px 0;border-top:1px solid var(--ink)}
 .info>div{display:none}
-.info img{width:120px;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
-.info .pane{grid-column:1/-1;display:none;grid-template-columns:120px 1fr;gap:20px;align-items:center}
+.info .pane{grid-column:1/-1;display:none;grid-template-columns:1fr;gap:20px;align-items:center}
 .info .pane h3{font:900 clamp(26px,2.4vw,36px)/1.25 var(--serif);letter-spacing:.06em}
 .info .pane p{color:var(--soft);font-size:17px;margin-top:2px}
 .info .pane .btn{margin-top:14px;min-height:50px;padding:0 20px;font-size:16px}
@@ -347,7 +338,7 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
   .h-copy .acts .btn{flex:1;padding:0 14px;white-space:nowrap}
   .score b{font-size:40px}
   .score span{font-size:15px}
-  .info .pane{grid-template-columns:88px 1fr}.info img{width:88px}
+  
   .tones>label{display:inline-flex}
   .tones{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
   .tones legend{grid-column:1/-1}
@@ -473,7 +464,7 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
     <div>
       <p class="kick">Try a Colour</p>
       <h2 id="tt" data-lines>選色試穿</h2>
-      <p class="lead" style="margin-top:16px">選一個橙巖做過的顏色，車身會即時換上去。喜歡就一鍵放進估價訊息。</p>
+      <p class="lead" style="margin-top:16px">選一個橙巖做過的顏色，看那台車貼完的樣子。喜歡就一鍵放進估價訊息。</p>
       <fieldset class="tones">
         <legend>膜料顏色</legend>
         <label class="tone" style="--t:#9DB8C8"><input type="radio" name="tone" value="blue" checked><i></i><b>溢彩藍</b><small>霧面帶幻彩</small></label>
@@ -487,53 +478,22 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
     </div>
     <div>
       <div class="stagecar" data-cur>
-        <span class="lab" aria-hidden="true">CHEYENNE STUDIO</span>
-        <svg class="car" viewBox="0 0 1000 400" role="img" aria-label="一台跑車的側面輪廓，車身換上選的膜料顏色">
-          <defs>
-            <clipPath id="body"><path id="bp" d="M62 262C58 236 70 214 104 206C170 192 250 182 322 176C372 140 432 108 512 100C600 94 668 104 726 134C790 158 872 170 930 182C952 188 960 214 954 246C950 268 940 284 914 288L841 288A66 66 0 0 0 709 288L296 288A66 66 0 0 0 164 288L92 288C74 286 64 278 62 262Z"/></clipPath>
-            <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".38" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#000" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/></linearGradient>
-            <linearGradient id="grd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".38"/><stop offset="1" stop-color="#000" stop-opacity=".05"/></linearGradient>
-            <linearGradient id="irg" x1="0" y1="0" x2="1" y2=".3"><stop offset=".1" stop-color="#F3B8E0"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#B9A8F2"/></linearGradient>
-            <linearGradient id="swp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-            <radialGradient id="rim" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#E9EAEC"/><stop offset=".7" stop-color="#9A9DA3"/><stop offset="1" stop-color="#55585E"/></radialGradient>
-            <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4249"/><stop offset="1" stop-color="#14181B"/></linearGradient>
-            <filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="7"/></filter>
-            <filter id="sh" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="9"/></filter>
-            <g id="wheel"><circle r="61" fill="#17181B"/><circle r="58" fill="none" stroke="#2A2C30" stroke-width="3"/><circle r="45" fill="url(#rim)"/><path d="M-20 -30A36 36 0 0 1 22 -30L16 -20A26 26 0 0 0 -14 -20Z" fill="#D64A20"/><g fill="#2B2E33"><circle r="34" fill="none" stroke="#2B2E33" stroke-width="2"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z" transform="rotate(72)"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z" transform="rotate(144)"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z" transform="rotate(216)"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z" transform="rotate(288)"/></g><circle r="11" fill="#C9CBCF"/><circle r="5" fill="#2B2E33"/></g>
-          </defs>
-          <ellipse cx="510" cy="340" rx="440" ry="16" fill="#000" opacity=".32" filter="url(#sh)"/>
-          <g clip-path="url(#body)">
-            <rect class="paint" x="0" y="80" width="1000" height="230"/>
-            <rect class="iri" x="0" y="80" width="1000" height="230" fill="url(#irg)"/>
-            <g class="gl">
-              <rect x="0" y="80" width="1000" height="150" fill="url(#sky)" opacity=".55"/>
-              <g fill="#fff" opacity=".9"><rect x="420" y="98" width="56" height="9" rx="2"/><rect x="490" y="96" width="56" height="9" rx="2"/><rect x="560" y="97" width="56" height="9" rx="2"/><rect x="630" y="102" width="46" height="8" rx="2"/><rect x="150" y="190" width="60" height="6" rx="2"/><rect x="224" y="186" width="60" height="6" rx="2"/></g>
-              <rect x="0" y="232" width="1000" height="80" fill="url(#grd)"/>
-              <path d="M110 214C300 198 600 186 932 194" stroke="#fff" stroke-width="3" fill="none" opacity=".9"/>
-            </g>
-            <rect width="1000" height="400" fill="url(#shade)"/>
-            <rect class="sweep" x="0" y="60" width="220" height="280" fill="url(#swp)" opacity=".9"/>
-          </g>
-          <path d="M352 178C400 144 450 118 516 112C596 107 654 116 708 140C716 144 716 152 706 154C600 162 470 170 352 178Z" fill="url(#glass)"/>
-          <path d="M380 170C430 140 470 126 520 122L500 166Z" fill="#fff" opacity=".12"/>
-          <path class="paint" d="M556 109L570 109L560 162L546 163Z"/>
-          <g fill="none" stroke="#000" stroke-opacity=".28" stroke-width="1.6"><path d="M352 180C356 226 360 258 364 286"/><path d="M606 160C612 206 616 248 618 286"/></g>
-          <rect x="560" y="196" width="40" height="6" rx="3" fill="#1b1c1e" opacity=".75"/>
-          <path d="M76 222C100 210 140 204 172 203C152 216 112 228 80 233Z" fill="#F4F3EF"/><path d="M90 224C112 216 134 212 154 210" stroke="#D64A20" stroke-width="0" fill="none"/>
-          <path d="M928 194C944 197 952 204 955 214L898 216C908 206 918 198 928 194Z" fill="#7E1712"/>
-          <path d="M300 288L706 288L698 278L308 278Z" fill="#000" opacity=".3"/><path d="M158 290A72 72 0 0 1 302 290Z" fill="#141518"/><path d="M703 290A72 72 0 0 1 847 290Z" fill="#141518"/>
-          <use href="#wheel" x="230" y="290"/><use href="#wheel" x="775" y="290"/>
-        </svg>
+        <img class="shot" data-tone="blue" src="img/own/t-blue.webp" width="1000" height="1000" alt="溢彩藍改色膜的 Tesla Model Y 門把，霧面車身泛著粉紫光" loading="lazy" decoding="async">
+        <img class="shot" data-tone="miami" src="img/own/t-miami.webp" width="1000" height="1000" alt="邁阿密藍改色膜的 BMW 330T 前保桿" loading="lazy" decoding="async">
+        <img class="shot" data-tone="sakura" src="img/own/t-sakura.webp" width="1000" height="1000" alt="櫻花粉改色膜的 VW Golf GTI 車頭" loading="lazy" decoding="async">
+        <img class="shot" data-tone="berry" src="img/own/t-berry.webp" width="1000" height="1000" alt="冰莓粉改色犀牛皮的 Porsche 718 側面" loading="lazy" decoding="async">
+        <img class="shot" data-tone="red" src="img/own/t-red.webp" width="1000" height="1000" alt="經典高貴紅改色膜的 VW Golf R 葉子板" loading="lazy" decoding="async">
+        <img class="shot" data-tone="grey" src="img/own/t-grey.webp" width="1000" height="1000" alt="尊爵灰改色膜的 VW Tiguan R 車頭" loading="lazy" decoding="async">
+        <img class="shot" data-tone="white" src="img/own/t-white.webp" width="1000" height="1000" alt="水晶白改色犀牛皮的 Benz GLC300 車門與後照鏡" loading="lazy" decoding="async">
       </div>
       <div class="info" aria-live="polite">
-        <div class="pane" data-tone="blue"><img src="img/own/c-myblue.webp" width="880" height="1100" alt="" loading="lazy"><div><h3>溢彩藍</h3><p>做過的車：Tesla Model Y（改色膜）</p><p class="hex num">取樣 #9DB8C8・霧面帶幻彩</p><button class="btn" type="button" data-msg="我想做溢彩藍改色膜（看過你們做的 Tesla Model Y）">把「我想做溢彩藍改色膜」放進估價訊息</button></div></div>
-        <div class="pane" data-tone="miami"><img src="img/own/w-330t-film.webp" width="720" height="563" alt="" loading="lazy"><div><h3>邁阿密藍</h3><p>做過的車：BMW 330T（改色膜）</p><p class="hex num">取樣 #2E9AD3・亮面</p><button class="btn" type="button" data-msg="我想做邁阿密藍改色膜（看過你們做的 BMW 330T）">把「我想做邁阿密藍改色膜」放進估價訊息</button></div></div>
-        <div class="pane" data-tone="sakura"><img src="img/own/c-gti.webp" width="880" height="1100" alt="" loading="lazy"><div><h3>櫻花粉</h3><p>做過的車：VW Golf GTI（改色膜）</p><p class="hex num">取樣 #D6AFC2・亮面</p><button class="btn" type="button" data-msg="我想做櫻花粉改色膜（看過你們做的 VW Golf GTI）">把「我想做櫻花粉改色膜」放進估價訊息</button></div></div>
-        <div class="pane" data-tone="berry"><img src="img/own/c-718.webp" width="880" height="1100" alt="" loading="lazy"><div><h3>冰莓粉</h3><p>做過的車：Porsche 718（改色犀牛皮）</p><p class="hex num">取樣 #A68B92・亮面</p><button class="btn" type="button" data-msg="我想做冰莓粉改色犀牛皮（看過你們做的 Porsche 718）">把「我想做冰莓粉改色犀牛皮」放進估價訊息</button></div></div>
-        <div class="pane" data-tone="red"><img src="img/own/w-golfr-red.webp" width="1080" height="806" alt="" loading="lazy"><div><h3>經典高貴紅</h3><p>做過的車：VW Golf R（改色膜）</p><p class="hex num">取樣 #A3161F・亮面</p><button class="btn" type="button" data-msg="我想做經典高貴紅改色膜（看過你們做的 VW Golf R）">把「我想做經典高貴紅改色膜」放進估價訊息</button></div></div>
-        <div class="pane" data-tone="grey"><img src="img/own/c-tig.webp" width="880" height="1100" alt="" loading="lazy"><div><h3>尊爵灰</h3><p>做過的車：VW Tiguan R（改色膜）</p><p class="hex num">取樣 #8E8D90・絲綢霧面</p><button class="btn" type="button" data-msg="我想做尊爵灰改色膜（看過你們做的 VW Tiguan R）">把「我想做尊爵灰改色膜」放進估價訊息</button></div></div>
-        <div class="pane" data-tone="white"><img src="img/own/w-glc-mirror.webp" width="1080" height="1133" alt="" loading="lazy"><div><h3>水晶白</h3><p>做過的車：Benz GLC300（改色犀牛皮）</p><p class="hex num">取樣 #F1F0EC・亮面</p><button class="btn" type="button" data-msg="我想做水晶白改色犀牛皮（看過你們做的 Benz GLC300）">把「我想做水晶白改色犀牛皮」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="blue"><div><h3>溢彩藍</h3><p>做過的車：Tesla Model Y（改色膜）</p><p class="hex num">取樣 #9DB8C8・霧面帶幻彩</p><button class="btn" type="button" data-msg="我想做溢彩藍改色膜（看過你們做的 Tesla Model Y）">把「我想做溢彩藍改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="miami"><div><h3>邁阿密藍</h3><p>做過的車：BMW 330T（改色膜）</p><p class="hex num">取樣 #2E9AD3・亮面</p><button class="btn" type="button" data-msg="我想做邁阿密藍改色膜（看過你們做的 BMW 330T）">把「我想做邁阿密藍改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="sakura"><div><h3>櫻花粉</h3><p>做過的車：VW Golf GTI（改色膜）</p><p class="hex num">取樣 #D6AFC2・亮面</p><button class="btn" type="button" data-msg="我想做櫻花粉改色膜（看過你們做的 VW Golf GTI）">把「我想做櫻花粉改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="berry"><div><h3>冰莓粉</h3><p>做過的車：Porsche 718（改色犀牛皮）</p><p class="hex num">取樣 #A68B92・亮面</p><button class="btn" type="button" data-msg="我想做冰莓粉改色犀牛皮（看過你們做的 Porsche 718）">把「我想做冰莓粉改色犀牛皮」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="red"><div><h3>經典高貴紅</h3><p>做過的車：VW Golf R（改色膜）</p><p class="hex num">取樣 #A3161F・亮面</p><button class="btn" type="button" data-msg="我想做經典高貴紅改色膜（看過你們做的 VW Golf R）">把「我想做經典高貴紅改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="grey"><div><h3>尊爵灰</h3><p>做過的車：VW Tiguan R（改色膜）</p><p class="hex num">取樣 #8E8D90・絲綢霧面</p><button class="btn" type="button" data-msg="我想做尊爵灰改色膜（看過你們做的 VW Tiguan R）">把「我想做尊爵灰改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="white"><div><h3>水晶白</h3><p>做過的車：Benz GLC300（改色犀牛皮）</p><p class="hex num">取樣 #F1F0EC・亮面</p><button class="btn" type="button" data-msg="我想做水晶白改色犀牛皮（看過你們做的 Benz GLC300）">把「我想做水晶白改色犀牛皮」放進估價訊息</button></div></div>
       </div>
       <p class="try-tip" aria-live="polite"></p>
     </div>
@@ -549,7 +509,8 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
 .try:has([value=grey]:checked){--c:#8E8D90;--gloss:.38;--iri:0;--blur:url(#soft)}
 .try:has([value=white]:checked){--c:#F1F0EC;--gloss:.7;--iri:0;--blur:none}
 .try:has([value=blue]:checked) .pane[data-tone=blue],.try:has([value=miami]:checked) .pane[data-tone=miami],.try:has([value=sakura]:checked) .pane[data-tone=sakura],.try:has([value=berry]:checked) .pane[data-tone=berry],.try:has([value=red]:checked) .pane[data-tone=red],.try:has([value=grey]:checked) .pane[data-tone=grey],.try:has([value=white]:checked) .pane[data-tone=white]{display:grid}
-.car .gl{filter:var(--blur)}
+.try:has([value=blue]:checked) .shot[data-tone=blue],.try:has([value=miami]:checked) .shot[data-tone=miami],.try:has([value=sakura]:checked) .shot[data-tone=sakura],.try:has([value=berry]:checked) .shot[data-tone=berry],.try:has([value=red]:checked) .shot[data-tone=red],.try:has([value=grey]:checked) .shot[data-tone=grey],.try:has([value=white]:checked) .shot[data-tone=white]{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.stagecar .shot{transition:none;transform:none}}
 /* 手機：換格改淡入、拿掉全螢幕顆粒層，減輕顯示負擔 */
 @media (pointer:coarse){@keyframes wipe{from{opacity:0}to{opacity:1}}}
 /* 矮的手機（如 iPhone SE）：大字會壓到店名小字，店名小字先收起來 */
@@ -674,8 +635,7 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
   if(!RM)new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()})).observe(hv);
 
   // 選色試穿：換色時一道光掃過車身；長廊的「試穿這個顏色」直接選好
-  const car=document.querySelector('.car'),tip=document.querySelector('.try-tip');
-  document.querySelectorAll('[name=tone]').forEach(r=>r.addEventListener('change',()=>{if(RM)return;car.classList.remove('go');void car.getBoundingClientRect();car.classList.add('go')}));
+  const tip=document.querySelector('.try-tip');
   document.querySelectorAll('a[data-tone]').forEach(a=>a.addEventListener('click',()=>{const r=document.querySelector(`[name=tone][value=${a.dataset.tone}]`);r.checked=true;r.dispatchEvent(new Event('change'))}));
   document.querySelectorAll('.pane .btn').forEach(b=>b.addEventListener('click',()=>{
     const f=document.querySelector('[data-quote]');if(!f||!f.note)return;
