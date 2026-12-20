@@ -20,3 +20,15 @@ w-*.webp、bay-*.webp
   w-myg-mirror   https://www.instagram.com/cpc_carartist/reel/De409DeSFvt/  Tesla Model Y 消光犀牛皮
   w-tig-*        https://www.instagram.com/cpc_carartist/reel/DeUCK6TRFyu/  VW Tiguan R 尊爵灰改色膜
   影片畫面右上或下方有店家自己的 Cheyenne 浮水印，保留未修。
+
+v-*.mp4、v-*.webp、c-*.webp（2026-12-20，旗艦頁 flagship.html 用）
+  從橙巖 Instagram @cpc_carartist 公開 Reels（未登入可看）下載原片，用 ffmpeg 剪掉片頭片尾、店標卡和字幕畫面，
+  有字幕的段落用裁切避開字幕列；H.264、無聲、60fps（30fps 原片是複製影格補到 60）。v-*.webp 是各影片第一格當海報，c-*.webp 是影片畫面擷取。
+  v-hero-land／v-hero-port  https://www.instagram.com/cpc_carartist/reel/Dau7DIbzX1-/  Tesla Model Y 溢彩藍改色膜
+  v-step1、c-tig            https://www.instagram.com/cpc_carartist/reel/DeUCK6TRFyu/  VW Tiguan R 尊爵灰改色膜（車內外深度清潔段落）
+  v-step2                   https://www.instagram.com/cpc_carartist/reel/Dcs2Pe-SN4v/  Ford Focus 9H石墨烯鍍膜（拋光段落）
+  v-step3                   Dau7DIbzX1-（溢彩藍貼膜）＋ https://www.instagram.com/cpc_carartist/reel/DfuhIUgPRWs/（Model Y 犀牛皮施工）
+  v-step4、c-gti            https://www.instagram.com/cpc_carartist/reel/DgQGsDNSgNE/  VW Golf GTI 櫻花粉改色膜＋ DfuhIUgPRWs（交車前）
+  c-myblue                  Dau7DIbzX1-
+  c-718                     https://www.instagram.com/cpc_carartist/reel/DfKV031yWPd/  Porsche 718 改色犀牛皮冰莓粉
+  色票上的色碼是從這些畫面取色，只是示意。
