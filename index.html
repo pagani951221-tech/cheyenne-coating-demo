@@ -1,266 +1,692 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW" data-intro="img/own/logo.png"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><meta name="color-scheme" content="only light">
-<title>橙巖車體鍍膜 Cheyenne｜台中南區鍍膜・犀牛皮・改色膜</title>
-<meta name="description" content="台中南區建國南路二段 205 號的車體工作室。車體鍍膜、TPU 犀牛皮、改色膜、拋光護理與洗車，依車型與施工範圍報價，選好項目就能把估價訊息傳到 LINE。">
+<title>橙巖車體鍍膜 Cheyenne｜鍍膜・犀牛皮・改色膜｜台中南區</title>
+<meta name="description" content="台中南區建國南路二段 205 號的車體工作室。從洗車、拋光到鍍膜、TPU 犀牛皮、改色膜與交車，看橙巖怎麼做一台車；選一個做過的膜料顏色試穿，再把估價訊息傳到 LINE。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="橙巖車體鍍膜 Cheyenne｜台中南區鍍膜・犀牛皮・改色膜">
-<meta property="og:description" content="車體鍍膜、TPU 犀牛皮、改色膜、拋光護理與洗車。Google 評分 5.0・202 則評論。選好項目，估價訊息一鍵傳到 LINE。">
+<meta property="og:title" content="橙巖車體鍍膜 Cheyenne｜你在乎的愛車，交給同樣在乎的橙巖">
+<meta property="og:description" content="鍍膜、TPU 犀牛皮、改色膜。看一台車從進店到交車，在色票長廊選一個做過的顏色試穿。Google 評分 5.0・202 則評論。">
 <meta property="og:url" content="https://pagani951221-tech.github.io/cheyenne-coating-demo/">
-<meta property="og:image" content="https://pagani951221-tech.github.io/cheyenne-coating-demo/img/og/index.jpg">
+<meta property="og:image" content="https://pagani951221-tech.github.io/cheyenne-coating-demo/img/og/flagship.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="img/own/mark.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/own/v-hero-land.webp" media="(orientation: landscape)">
+<link rel="preload" as="image" href="img/own/v-hero-port.webp" media="(orientation: portrait)">
+<script>document.documentElement.classList.add('js');if(!sessionStorage.getItem('fl-seen')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')</script>
 <style>
-/* 招牌風格：店面是黑色外牆、白色圓胖的 Cheyenne 字、中間一個橘紅 y，字下面三塊白底招牌「長效鍍膜／拋光護理／車漆修復」。
-   整頁翻成淺色：暖白當牆、墨黑當字、橘紅只給 y 和重點。 */
-:root{--bg:#F2EEE7;--paper:#FAF7F2;--ink:#1B1D1B;--soft:#58534C;--line:#DAD3C8;--org:#D64A20;--org-t:#AE3912;--leaf:#4C6A3B;--m:clamp(18px,4vw,56px)}
+/* 旗艦：整頁是精品車廠的淺色展間。暖石灰底、墨黑字，橘紅只留給招牌上那個 y。
+   影片都是橙巖 IG 自己的施工片段；顏色、車款、做法都照店家公開寫的。 */
+@property --c{syntax:'<color>';inherits:true;initial-value:#9DB8C8}
+@property --gloss{syntax:'<number>';inherits:true;initial-value:.5}
+@property --iri{syntax:'<number>';inherits:true;initial-value:0}
+:root{--bg:#EEEAE3;--paper:#F7F4EF;--stone:#E4DED4;--ink:#151615;--soft:#59544D;--line:#D3CBBF;--org:#D64A20;--org-t:#A8370F;
+  --m:clamp(20px,4.2vw,64px);--ease:cubic-bezier(.16,1,.3,1);--inout:cubic-bezier(.76,0,.24,1);
+  --lat:"Archivo","Noto Sans TC",system-ui,sans-serif;--serif:"Noto Serif TC",serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font:18px/1.85 "Noto Sans TC",system-ui,sans-serif;letter-spacing:.03em}
-img{display:block;max-width:100%;height:auto}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:18px/1.85 "Noto Sans TC",system-ui,sans-serif;letter-spacing:.03em;-webkit-font-smoothing:antialiased}
+html.intro{overflow:hidden}
+img,video,svg{display:block;max-width:100%}
+img{height:auto}
 a{color:inherit}
-.wrap{max-width:1280px;margin:0 auto;padding:0 var(--m)}
-.lat{font-family:Nunito,"Noto Sans TC",sans-serif;font-weight:900;letter-spacing:0}
-.num{font-variant-numeric:tabular-nums}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:4px;background:var(--ink);color:var(--paper);font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:17px;font-family:inherit}
-@media (hover:hover){.btn:hover{background:#3a3d3a}}
-.btn:active{transform:scale(.98)}
-.plain{display:inline-flex;align-items:center;min-height:48px;font-weight:700;text-underline-offset:6px}
+.num{font-variant-numeric:tabular-nums lining-nums}
+.lat{font-family:var(--lat);font-stretch:125%;letter-spacing:0}
+.kick{font:600 15px/1.4 var(--lat);font-stretch:112%;letter-spacing:.22em;text-transform:uppercase;color:var(--org-t)}
+.wrap{max-width:1440px;margin:0 auto;padding:0 var(--m)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
+.lead{color:var(--soft);font-size:18px;max-width:34em}
+:focus-visible{outline:2px solid var(--org-t);outline-offset:3px}
 
-header.wrap{display:flex;align-items:center;gap:28px;padding-top:16px;padding-bottom:16px}
-header .brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none}
-header .brand img:first-child{height:40px;width:auto}
-header .brand img:last-child{height:24px;width:auto}
-header nav{display:flex;gap:26px}
-header nav a{text-decoration:none;padding:10px 0;font-size:16px}
-@media (hover:hover){header nav a:hover{color:var(--org-t)}}
+/* 按鈕：方角、墨黑；hover 時一道光從左掃到右 */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 30px;border-radius:2px;background:var(--ink);color:var(--paper);font:700 17px/1 "Noto Sans TC",sans-serif;letter-spacing:.08em;text-decoration:none;border:0;cursor:pointer}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-110%)}
+@media (hover:hover){.btn:hover::after{transform:translateX(110%);transition:transform .8s var(--ease)}}
+.btn:active{scale:.98}
+.btn i{font-style:normal;font-family:var(--lat)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost::after{background:linear-gradient(105deg,transparent 30%,rgba(21,22,21,.1) 50%,transparent 70%)}
+.link{display:inline-flex;align-items:center;min-height:48px;font-weight:700;text-underline-offset:7px;text-decoration-thickness:1.5px}
 
-/* 首屏：招牌字特大橫跨整排，店面照片壓在字的下半；往下捲時 Che 往左、enne 往右，橘色的 y 往下掉，照片推近 */
-.hero{position:relative;display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(12px,2vw,28px);max-width:1440px;margin:0 auto;padding:clamp(8px,2vw,20px) var(--m) clamp(64px,8vw,110px);overflow:hidden}
-.where{grid-column:1/-1;grid-row:1;font-size:15px;color:var(--soft);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
-.mega{grid-column:1/-1;grid-row:2;display:flex;justify-content:center;font-size:clamp(84px,20.5vw,300px);line-height:.92;margin-top:clamp(8px,1.6vw,22px);user-select:none;pointer-events:none}
-.mega span{display:block}
-.mega .y{color:var(--org)}
-.plates{grid-column:1/-1;grid-row:3;display:flex;justify-content:center;gap:clamp(8px,1.4vw,18px);margin-top:clamp(10px,1.4vw,18px);flex-wrap:wrap}
-.plates span{background:var(--ink);color:var(--paper);font-size:clamp(15px,1.5vw,20px);font-weight:700;letter-spacing:.5em;padding:4px .2em 4px .7em}
-.hero .pic{grid-column:5/13;grid-row:4;margin-top:clamp(28px,4vw,56px);position:relative;z-index:1}
-.hero .pic .ph{overflow:hidden;border-radius:2px;box-shadow:0 40px 80px -50px rgba(27,29,27,.55)}
-.hero .pic img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 100%}
-.cap{font-size:15px;color:var(--soft);margin-top:10px}
-.hero .copy{grid-column:1/5;grid-row:4;align-self:start;margin-top:clamp(28px,4vw,56px);position:relative;z-index:1;padding-bottom:4px}
-h1{font-size:clamp(26px,2.4vw,38px);line-height:1.4;letter-spacing:.06em;font-weight:900}
-.hero .lead{margin-top:16px;font-size:17px;color:var(--soft)}
-.hero .acts{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:24px}
+/* 開場：店標＋真的在等首屏影片和圖片的進度，最多 1.5 秒，然後整片往上收 */
+.op{display:none}
+.intro .op{display:grid;position:fixed;inset:0;z-index:90;place-items:center;background:var(--paper);clip-path:inset(0 0 0 0);transition:clip-path 1s var(--inout)}
+.op.out{clip-path:inset(0 0 100% 0)}
+.op .in{display:grid;justify-items:center;gap:22px}
+.op img{width:min(220px,46vw);height:auto;animation:op-in .9s var(--ease) both}
+.op .bar{width:min(240px,50vw);height:1px;background:var(--line);position:relative;overflow:hidden}
+.op .bar b{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(var(--k,0));transition:transform .35s var(--ease)}
+.op .pct{font:500 15px/1 var(--lat);letter-spacing:.2em;color:var(--soft)}
+@keyframes op-in{from{opacity:0;transform:translateY(14px)}}
+
+/* 頁首：往下捲收起來，往上捲出現 */
+.hd{position:fixed;left:0;right:0;top:var(--bar,0px);z-index:40;display:flex;align-items:center;gap:28px;padding:12px var(--m);transition:transform .5s var(--ease),background-color .3s,box-shadow .3s}
+.hd.solid{background:rgba(247,244,239,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(21,22,21,.08)}
+.hd.hide{transform:translateY(-110%)}
+.hd .brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;min-height:44px}
+.hd .brand img:first-child{height:36px;width:auto}
+.hd .brand img:last-child{height:20px;width:auto}
+.hd nav{display:flex;gap:6px}
+.hd nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-size:16px;font-weight:500}
+@media (hover:hover){.hd nav a:hover{color:var(--org-t)}}
+.hd .btn{min-height:46px;padding:0 20px;font-size:16px}
+
+/* ── 首屏：影片從特大的 Cheyenne 字裡透出來；往下捲，字放大散開、影片變全螢幕 ── */
+.hero{position:relative;height:260vh;view-timeline:--hero block}
+.h-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--paper)}
+.h-vid{position:absolute;inset:0}
+.h-vid video,.h-vid img{width:100%;height:100%;object-fit:cover}
+.h-mask{position:absolute;inset:0;width:100%;height:100%;transform-origin:var(--ox,50%) var(--oy,50%);will-change:transform}
+.h-mask .mob{display:none}
+.h-mask text{font-family:var(--lat);font-stretch:125%;font-weight:900}
+.h-top{position:absolute;left:0;right:0;top:0;padding:calc(76px + 1vh) var(--m) 0;display:flex;justify-content:space-between;gap:16px;font-size:15px;color:var(--soft);letter-spacing:.08em}
+.h-top span:last-child{text-align:right}
+.h-copy{position:absolute;left:0;right:0;bottom:0;padding:0 var(--m) calc(clamp(28px,5vh,56px) + var(--bar0,0px));display:grid;grid-template-columns:8fr 4fr;gap:24px 48px;align-items:end}
+.h-copy .name{font-size:16px;font-weight:700;letter-spacing:.2em;color:var(--soft);margin-bottom:10px}
+.h-copy h1{font:900 clamp(28px,3vw,46px)/1.3 var(--serif);letter-spacing:.05em}
+.h-copy h1 small{display:block;font:500 15px/1.6 "Noto Sans TC",sans-serif;color:var(--soft);letter-spacing:.06em;margin-top:8px}
+.h-copy .acts{display:flex;gap:14px;justify-content:flex-end;flex-wrap:wrap}
+.h-cap{position:absolute;left:var(--m);right:var(--m);bottom:clamp(24px,5vh,48px);display:flex;justify-content:space-between;align-items:end;gap:16px;color:#fff;opacity:0;pointer-events:none}
+.h-cap b{display:block;font:900 clamp(26px,3.4vw,52px)/1.15 var(--serif);letter-spacing:.05em}
+.h-cap span{font-size:15px;letter-spacing:.1em;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.h-shade{position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(10,14,18,.55));opacity:0}
+.h-hint{position:absolute;left:50%;bottom:var(--bar0,0px);width:1px;height:clamp(28px,5vh,52px);background:var(--ink);transform-origin:top;animation:hint 2.2s var(--inout) infinite}
+@keyframes hint{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}50.1%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (prefers-reduced-motion:no-preference){
+  html:not(.intro) .h-vid .zin{animation:zin 2.2s var(--ease) both}
+  html:not(.intro) .h-copy>*{animation:rise 1.1s var(--ease) both}
+  html:not(.intro) .h-copy>*:nth-child(2){animation-delay:.12s}
+}
+@keyframes zin{from{transform:scale(1.18)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
 @supports (animation-timeline:view()){
   @media (prefers-reduced-motion:no-preference){
-    .hero{view-timeline:--hero block}
-    .mega span{animation:linear both;animation-timeline:--hero;animation-range:exit 0% exit 85%}
-    .mega span:nth-child(1){animation-name:to-l}.mega span:nth-child(3){animation-name:to-r}.mega .y{animation-name:drop}
-    .hero .pic{animation:push linear both;animation-timeline:--hero;animation-range:exit 0% exit 90%}
+    .h-mask{animation:hm-zoom cubic-bezier(.5,0,.85,.35) both,hm-fade linear both;animation-timeline:--hero,--hero;animation-range:contain 0% contain 56%,contain 42% contain 56%}
+    .h-copy,.h-top,.h-hint{animation:h-out linear both;animation-timeline:--hero;animation-range:contain 0% contain 14%}
+    .h-vid video{animation:hv-push linear both;animation-timeline:--hero;animation-range:contain 0% contain 60%}
+    .h-cap,.h-shade{animation:h-in linear both;animation-timeline:--hero;animation-range:contain 60% contain 78%}
   }
 }
-@keyframes to-l{to{transform:translateX(-16vw);opacity:.15}}
-@keyframes to-r{to{transform:translateX(16vw);opacity:.15}}
-@keyframes drop{to{transform:translateY(30%) scale(1.25)}}
-@keyframes push{to{transform:translateY(-5%) scale(1.05)}}
-@media (prefers-reduced-motion:no-preference){
-  .mega{animation:rise 1.15s cubic-bezier(.16,1,.3,1) both}
-  .plates span{animation:fade .8s cubic-bezier(.16,1,.3,1) both;animation-delay:.35s}
-  .hero .pic .ph{animation:settle 1.25s cubic-bezier(.16,1,.3,1) both}
+@keyframes hm-zoom{to{transform:scale(26)}}
+@keyframes hm-fade{to{opacity:0;visibility:hidden}}
+@keyframes h-out{to{opacity:0;transform:translateY(-36px)}}
+@keyframes hv-push{from{transform:scale(1.22)}to{transform:scale(1)}}
+@keyframes h-in{to{opacity:1}}
+/* 不支援捲動動畫：首屏就停在「字裡透出影片」，下面直接接內容 */
+@supports not (animation-timeline:view()){.hero{height:auto}.h-stage{position:relative}}
+@media (prefers-reduced-motion:reduce){.hero{height:auto}.h-stage{position:relative}.h-hint{display:none}}
+
+/* ── 五個堅持：店家 IG 寫的五件事，捲到哪一行，哪一行亮起來 ── */
+.vow{padding:clamp(96px,13vw,200px) 0 clamp(80px,10vw,150px)}
+.vow .g{display:grid;grid-template-columns:4fr 8fr;gap:clamp(28px,5vw,96px);align-items:start}
+.vow .side{position:sticky;top:110px}
+.vow .side p{margin-top:18px}
+.vow ol{list-style:none;border-top:1px solid var(--ink)}
+.vow li{display:grid;grid-template-columns:clamp(48px,6vw,96px) 1fr;align-items:baseline;gap:12px;padding:clamp(14px,1.8vw,26px) 0;border-bottom:1px solid var(--line)}
+.vow li b{font:600 16px/1 var(--lat);color:var(--org-t);letter-spacing:.1em}
+.vow li span{font:900 clamp(40px,6.4vw,104px)/1.08 var(--serif);letter-spacing:.08em}
+.vow li small{grid-column:2;font-size:17px;color:var(--soft);margin-top:4px;letter-spacing:.04em}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:clamp(56px,7vw,110px);border-top:1px solid var(--ink)}
+.score>div{padding:22px 24px 0 0}
+.score>div+div{padding-left:24px;border-left:1px solid var(--line)}
+.score b{display:block;font:800 clamp(48px,6vw,92px)/1 var(--lat);font-stretch:118%;letter-spacing:-.01em}
+.score span{display:block;margin-top:10px;font-size:16px;color:var(--soft)}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .vow li span{animation:lit linear both;animation-timeline:view();animation-range:entry 60% cover 42%}
+  }
 }
-@keyframes rise{from{opacity:0;transform:translateY(22%)}}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}}
-@keyframes settle{from{opacity:0;transform:translateY(40px) scale(.97)}}
+@keyframes lit{from{opacity:.16;transform:translateX(-14px)}}
 
-section.blk{padding-top:clamp(72px,9vw,130px)}
-h2{font-size:clamp(30px,3.4vw,46px);line-height:1.3;letter-spacing:.06em;font-weight:900}
-.kick{font:900 15px Nunito,sans-serif;color:var(--org-t);letter-spacing:.12em}
-.head{display:grid;grid-template-columns:5fr 7fr;gap:32px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
-.head p{color:var(--soft);font-size:17px;max-width:36em}
+/* ── 釘住場景一：一台車，從進店到交車（同一個畫面隨捲動換場）── */
+.proc{position:relative;background:var(--paper)}
+.p-stage{padding:clamp(80px,10vw,140px) 0}
+.p-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(28px,4vw,56px)}
+.p-steps{list-style:none;display:grid;gap:clamp(56px,7vw,96px)}
+.st{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,72px);align-items:center}
+.st figure{grid-column:2;grid-row:1;position:relative;aspect-ratio:4/3;overflow:hidden;background:#20262b;border-radius:2px}
+.st figure video,.st figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.st figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 14px;background:linear-gradient(transparent,rgba(8,10,12,.6));color:#fff;font-size:15px;letter-spacing:.08em}
+.st .tx{grid-column:1;grid-row:1}
+.st .no{font:800 clamp(72px,9vw,150px)/.9 var(--lat);font-stretch:125%;color:transparent;-webkit-text-stroke:1.5px var(--ink);letter-spacing:-.02em}
+.st h3{font:900 clamp(28px,3vw,44px)/1.25 var(--serif);letter-spacing:.06em;margin-top:18px}
+.st h3 small{display:block;font:600 15px/1.6 var(--lat);letter-spacing:.2em;color:var(--org-t);text-transform:uppercase;margin-bottom:6px}
+.st .say{font:700 20px/1.6 "Noto Sans TC",sans-serif;margin-top:14px}
+.st p{color:var(--soft);margin-top:10px;max-width:28em}
+.p-rail{display:none}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .proc{height:460vh;view-timeline:--proc block}
+    .p-stage{position:sticky;top:0;height:100vh;height:100svh;padding:clamp(84px,11vh,120px) 0 clamp(28px,5vh,56px);display:flex;flex-direction:column}
+    .p-stage>.wrap{flex:1;display:flex;flex-direction:column;width:100%;min-height:0}
+    .p-steps{position:relative;flex:1;display:block;min-height:0}
+    .st{position:absolute;inset:0;align-items:center}
+    .st figure{max-height:100%;width:100%;justify-self:end}
+    .st:nth-child(2) figure{animation:wipe linear both;animation-timeline:--proc;animation-range:contain 19% contain 31%}
+    .st:nth-child(3) figure{animation:wipe linear both;animation-timeline:--proc;animation-range:contain 44% contain 56%}
+    .st:nth-child(4) figure{animation:wipe linear both;animation-timeline:--proc;animation-range:contain 69% contain 81%}
+    .st figure>video{animation:settle linear both;animation-timeline:--proc}
+    .st:nth-child(1) figure>video{animation-range:contain 0% contain 25%}
+    .st:nth-child(2) figure>video{animation-range:contain 19% contain 50%}
+    .st:nth-child(3) figure>video{animation-range:contain 44% contain 75%}
+    .st:nth-child(4) figure>video{animation-range:contain 69% contain 100%}
+    .st:nth-child(1) .tx{animation:tx-out linear both;animation-timeline:--proc;animation-range:contain 19% contain 25%}
+    .st:nth-child(2) .tx{animation:tx-io linear both;animation-timeline:--proc;animation-range:contain 25% contain 50%}
+    .st:nth-child(3) .tx{animation:tx-io linear both;animation-timeline:--proc;animation-range:contain 50% contain 75%}
+    .st:nth-child(4) .tx{animation:tx-in linear both;animation-timeline:--proc;animation-range:contain 75% contain 81%}
+    .p-rail{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:clamp(16px,3vh,32px)}
+    .p-rail span{position:relative;padding-top:12px;font-size:15px;color:var(--soft);letter-spacing:.06em}
+    .p-rail span::before,.p-rail span::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--line)}
+    .p-rail span::after{background:var(--ink);transform-origin:left;transform:scaleX(0);animation:fill linear both;animation-timeline:--proc}
+    .p-rail span:nth-child(1)::after{animation-range:contain 0% contain 25%}
+    .p-rail span:nth-child(2)::after{animation-range:contain 25% contain 50%}
+    .p-rail span:nth-child(3)::after{animation-range:contain 50% contain 75%}
+    .p-rail span:nth-child(4)::after{animation-range:contain 75% contain 100%}
+  }
+}
+@keyframes wipe{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
+@keyframes settle{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes tx-out{to{opacity:0;transform:translateY(-34px)}}
+@keyframes tx-in{from{opacity:0;transform:translateY(34px)}}
+@keyframes tx-io{0%{opacity:0;transform:translateY(34px)}24%,76%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-34px)}}
+@keyframes fill{to{transform:scaleX(1)}}
 
-/* 服務：像招牌底下那一排字，一行一項 */
-.svc{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,5vw,72px);align-items:start}
-.rows{border-top:2px solid var(--ink)}
-.row{display:grid;grid-template-columns:64px 1fr;gap:4px 20px;padding:22px 0;border-bottom:1px solid var(--line)}
-.row b{grid-row:1/3;font:900 28px/1.1 Nunito,sans-serif;color:var(--org-t);font-variant-numeric:tabular-nums}
-.row h3{font-size:22px;letter-spacing:.06em}
-.row p{color:var(--soft);font-size:17px}
-.svc .side{position:sticky;top:24px}
-.svc .side .ph{overflow:hidden;border-radius:2px}
-.svc .side img{width:100%;aspect-ratio:4/5;object-fit:cover}
+/* ── 釘住場景二：膜料色票長廊（往下捲，畫面往左走）── */
+.gal{position:relative;background:var(--bg)}
+.g-stage{padding:clamp(80px,10vw,140px) 0}
+.g-track{display:flex;gap:clamp(18px,2.4vw,36px);padding:0 var(--m);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.g-intro{flex:0 0 min(440px,80vw);display:flex;flex-direction:column;justify-content:center;gap:20px;scroll-snap-align:start}
+.chip{flex:0 0 auto;width:clamp(260px,28vw,420px);scroll-snap-align:start;display:flex;flex-direction:column}
+.chip .ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--stone)}
+.chip .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+@media (hover:hover){.chip:hover .ph img{transform:scale(1.04)}}
+.chip .sw{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:10px;padding:6px 12px 6px 6px;background:rgba(247,244,239,.92);border-radius:2px;font:600 14px/1 var(--lat);letter-spacing:.12em;color:var(--ink)}
+.chip .sw i{width:26px;height:26px;border-radius:1px;background:var(--t);box-shadow:inset 0 0 0 1px rgba(0,0,0,.12),inset 0 10px 12px -8px rgba(255,255,255,.7)}
+.chip .meta{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:baseline;padding-top:16px;border-top:3px solid var(--t);margin-top:14px}
+.chip .meta b{grid-row:1/3;font:600 15px/1 var(--lat);color:var(--soft);letter-spacing:.1em}
+.chip h3{font:900 clamp(28px,2.6vw,40px)/1.2 var(--serif);letter-spacing:.08em}
+.chip .meta span{font-size:16px;color:var(--soft)}
+.chip .meta a{grid-column:2;justify-self:start;margin-top:4px}
+.g-end{flex:0 0 min(420px,80vw);display:flex;flex-direction:column;justify-content:center;gap:20px;padding-right:var(--m);scroll-snap-align:start}
+.g-end p{font:900 clamp(28px,2.6vw,40px)/1.35 var(--serif);letter-spacing:.06em}
+.g-bar{display:none}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .gal{height:420vh;view-timeline:--gal block}
+    .g-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;padding:clamp(84px,12vh,130px) 0 clamp(24px,5vh,48px);display:flex;flex-direction:column;justify-content:center}
+    .g-track{overflow:visible;width:max-content;scroll-snap-type:none;animation:pan linear both;animation-timeline:--gal;animation-range:contain 4% contain 96%}
+    .chip{width:auto;height:min(74vh,calc((100vw - 2*var(--m)) * 1.05))}
+    .chip .ph{flex:1;min-height:0;aspect-ratio:auto;width:calc((min(74vh,(100vw - 2*var(--m)) * 1.05) - 120px) * .8)}
+    .chip .ph img{animation:drift linear both;animation-timeline:--gal}
+    .g-bar{display:block;position:absolute;left:var(--m);right:var(--m);bottom:clamp(16px,3vh,28px);height:2px;background:var(--line)}
+    .g-bar b{position:absolute;inset:0;background:var(--ink);transform-origin:left;animation:fill linear both;animation-timeline:--gal;animation-range:contain 4% contain 96%}
+  }
+}
+@keyframes pan{to{transform:translateX(calc(-100% + 100vw))}}
+@keyframes drift{from{transform:scale(1.12) translateX(4%)}to{transform:scale(1.12) translateX(-4%)}}
 
-/* 作品 */
-.grid{columns:4 230px;column-gap:14px}
-.grid figure{break-inside:avoid;margin-bottom:18px}
-.grid img{width:100%;border-radius:2px}
-.grid figcaption{font-size:15px;color:var(--soft);margin-top:8px}
-.grid figcaption b{color:var(--ink);font-weight:700}
+/* ── 選色試穿：選一個店家做過的顏色，車身即時換色，帶光澤反射 ── */
+.try{padding:clamp(96px,12vw,180px) 0 clamp(80px,10vw,140px);background:var(--paper)}
+.try .g{display:grid;grid-template-columns:4fr 8fr;gap:clamp(28px,5vw,80px);align-items:start}
+.tones{border:0;margin-top:28px}
+.tones legend{font-weight:700;margin-bottom:12px}
+.tone{position:relative;display:grid;grid-template-columns:36px 1fr auto;align-items:center;gap:14px;min-height:56px;padding:0 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.tone input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.tone i{width:36px;height:36px;border-radius:50%;background:var(--t);box-shadow:inset 0 0 0 1px rgba(0,0,0,.14),inset 0 12px 12px -8px rgba(255,255,255,.75);transition:transform .4s var(--ease)}
+.tone b{font:700 19px/1.3 "Noto Sans TC",sans-serif;letter-spacing:.06em}
+.tone small{font-size:15px;color:var(--soft)}
+.tone:has(input:checked){background:linear-gradient(90deg,var(--stone),transparent)}
+.tone:has(input:checked) i{transform:scale(1.12);box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--ink),inset 0 12px 12px -8px rgba(255,255,255,.75)}
+.tone:has(input:focus-visible){outline:2px solid var(--org-t);outline-offset:2px}
+@media (hover:hover){.tone:hover i{transform:scale(1.12)}}
+.stagecar{position:relative;background:linear-gradient(#E9E4DC,#F4F1EC 62%,#E2DCD2 62.2%,#EAE5DD);border-radius:2px;overflow:hidden;aspect-ratio:16/9}
+.stagecar::before{content:"";position:absolute;left:4%;right:4%;top:-2%;height:46%;background:linear-gradient(90deg,#6E6A64 0 1.4%,transparent 1.4%) 0 0/12.5% 100%,linear-gradient(#6E6A64 0 4%,transparent 4%) 0 0/100% 25%,linear-gradient(#FFFFFF,#F2F0EC);transform:perspective(520px) rotateX(62deg);transform-origin:50% 0;opacity:.9;box-shadow:0 0 60px 10px rgba(255,255,255,.8)}
+.stagecar::after{content:"";position:absolute;left:0;right:0;top:0;height:30%;background:linear-gradient(rgba(233,228,220,0),rgba(233,228,220,0) 40%,#ECE7E0)}
+.stagecar .lab{position:absolute;z-index:1;left:18px;bottom:16px;font:600 14px/1 var(--lat);letter-spacing:.2em;color:var(--soft)}
+.car{position:absolute;left:3%;right:3%;bottom:6%;width:94%;height:auto}
+.car .paint{fill:var(--c);transition:--c .9s var(--ease)}
+.car .gl{opacity:var(--gloss);transition:--gloss .9s var(--ease)}
+.car .iri{opacity:var(--iri);transition:--iri .9s var(--ease);mix-blend-mode:soft-light}
+.car .sweep{transform:translateX(-1200px)}
+.car.go .sweep{animation:sweep 1.3s var(--ease)}
+@keyframes sweep{from{transform:translateX(-700px)}to{transform:translateX(1200px)}}
+.info{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-top:20px;padding:18px 0;border-top:1px solid var(--ink)}
+.info>div{display:none}
+.info img{width:120px;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.info .pane{grid-column:1/-1;display:none;grid-template-columns:120px 1fr;gap:20px;align-items:center}
+.info .pane h3{font:900 clamp(26px,2.4vw,36px)/1.25 var(--serif);letter-spacing:.06em}
+.info .pane p{color:var(--soft);font-size:17px;margin-top:2px}
+.info .pane .btn{margin-top:14px;min-height:50px;padding:0 20px;font-size:16px}
+.hex{font:500 14px/1 var(--lat);letter-spacing:.14em;color:var(--soft);margin-top:8px}
+.try-tip{min-height:1.85em;margin-top:6px;color:var(--org-t);font-weight:700}
 
-/* 估價 */
-.quote{background:var(--paper);margin-top:clamp(72px,9vw,130px);padding:clamp(64px,8vw,110px) 0}
-.qwrap{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,5vw,72px)}
-.qwrap .intro p{color:var(--soft);margin-top:14px;font-size:17px}
+/* ── 預約估價：像精品車廠的預約頁 ── */
+.book{padding:clamp(96px,12vw,180px) 0 0}
+.book .top{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.bk{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,80px);align-items:start}
+.bk .card{position:sticky;top:96px}
+.bk .ph{overflow:hidden;border-radius:2px}
+.bk .ph img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 72%}
+.bk dl{display:grid;grid-template-columns:auto 1fr;gap:12px 24px;margin-top:22px;padding-top:18px;border-top:1px solid var(--ink);font-size:17px}
+.bk dt{color:var(--soft);font-size:15px;letter-spacing:.12em;padding-top:2px}
+.bk .tel{font:800 clamp(30px,3vw,44px)/1.1 var(--lat);font-stretch:118%;text-decoration:none;display:inline-flex;min-height:48px;align-items:center}
+.bk .acts{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:22px}
+.q{background:var(--paper);padding:clamp(22px,3.4vw,48px);border-radius:2px}
 .q-f{border:0;padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
-.q-f legend{font-weight:700;font-size:18px;margin-bottom:12px}
+.q-f legend{font-weight:700;font-size:18px;margin-bottom:12px;letter-spacing:.06em}
 .q-f legend small{font-weight:400;color:var(--soft);font-size:15px;margin-left:10px}
 .q-opts{display:flex;flex-wrap:wrap;gap:10px}
 .q-o{position:relative;cursor:pointer}
 .q-o input{position:absolute;opacity:0;inset:0;cursor:pointer}
-.q-o span{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1.5px solid var(--line);border-radius:4px;font-size:17px;background:var(--bg);transition:background-color 150ms,border-color 150ms,color 150ms}
+.q-o span{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid var(--line);border-radius:2px;font-size:17px;background:var(--bg);transition:background-color .2s,border-color .2s,color .2s}
 @media (hover:hover){.q-o:hover span{border-color:var(--ink)}}
 .q-o input:checked+span{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.q-o input:checked+span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--org);margin-right:10px}
+.q-o input:checked+span::before{content:"";width:7px;height:7px;background:var(--org);margin-right:10px}
 .q-o input:focus-visible+span{outline:2px solid var(--org-t);outline-offset:3px}
 .q-ins{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.q-in span{display:block;font-weight:700;margin-bottom:6px}
-.q-in input{width:100%;min-height:50px;padding:0 14px;border:1.5px solid var(--line);border-radius:4px;background:#fff;font:inherit;font-size:17px;color:var(--ink)}
-.q-in input:focus{outline:2px solid var(--org-t);outline-offset:1px;border-color:transparent}
-.q-out{margin-top:24px;background:var(--bg);border-left:3px solid var(--org);padding:18px 20px}
-.q-cap{font-size:15px;color:var(--soft)}
+.q-in span{display:block;font-weight:700;margin-bottom:6px;font-size:17px}
+.q-in input{width:100%;min-height:52px;padding:0 14px;border:0;border-bottom:1.5px solid var(--ink);border-radius:0;background:transparent;font:inherit;font-size:17px;color:var(--ink)}
+.q-in input:focus{outline:none;border-bottom-color:var(--org-t);background:rgba(255,255,255,.5)}
+.q-out{margin-top:26px;background:var(--bg);padding:18px 20px;border-left:3px solid var(--org)}
+.q-cap{font-size:15px;color:var(--soft);letter-spacing:.08em}
 .q-msg{display:block;white-space:pre-wrap;font-size:17px;margin-top:6px}
-.q-acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}
-.q-copy{min-height:52px;padding:0 22px;border:1.5px solid var(--ink);border-radius:4px;background:transparent;font:700 17px "Noto Sans TC",sans-serif;color:var(--ink);cursor:pointer}
+.q-acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.q-copy{min-height:54px;padding:0 22px;border:0;box-shadow:inset 0 0 0 1.5px var(--ink);border-radius:2px;background:transparent;font:700 17px "Noto Sans TC",sans-serif;color:var(--ink);cursor:pointer}
 .q-tip{margin-top:10px;min-height:1.85em;color:var(--org-t);font-weight:700}
+.noscript{padding:18px 20px;background:var(--bg)}
 
-/* 為什麼選 */
-.why{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,5vw,72px);align-items:start}
-.score{border-top:2px solid var(--ink);padding-top:18px}
-.score .big{font:900 clamp(96px,11vw,160px)/1 Nunito,sans-serif;letter-spacing:0}
-.score .big small{font-size:.28em;color:var(--soft);margin-left:6px}
-.score p{color:var(--soft);font-size:16px;margin-top:8px}
-.score .cnt{display:flex;gap:32px;margin-top:20px}
-.score .cnt b{display:block;font:900 40px/1.1 Nunito,sans-serif;font-variant-numeric:tabular-nums}
-.score .cnt i{font-style:normal}
-.facts li{list-style:none;padding:20px 0 20px 22px;border-bottom:1px solid var(--line);position:relative}
-.facts li::before{content:"";position:absolute;left:0;top:33px;width:8px;height:8px;background:var(--org)}
-.facts li b{display:block;font-size:20px}
-.facts li span{color:var(--soft);font-size:17px}
+/* ── 頁尾：招牌字橫跨整排，只露上半 ── */
+.ft{margin-top:clamp(96px,12vw,180px);background:var(--stone);overflow:hidden}
+.ft .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding-top:clamp(48px,6vw,88px);padding-bottom:clamp(28px,4vw,48px)}
+.ft h4{font:600 14px/1.4 var(--lat);letter-spacing:.22em;text-transform:uppercase;color:var(--soft);margin-bottom:10px;font-weight:600}
+.ft p,.ft a{font-size:16px}
+.ft a{display:inline-flex;min-height:44px;align-items:center}
+.ft .word{width:100%;height:auto;padding:0 clamp(8px,1.2vw,20px);margin-bottom:-1px;user-select:none}
+.ft .word text{font-family:var(--lat);font-stretch:125%;font-weight:900;fill:var(--ink)}
+.ft .fine{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:22px;border-top:1px solid rgba(21,22,21,.18);font-size:15px;color:var(--soft)}
 
-/* 時間地點 */
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;padding-bottom:clamp(72px,9vw,130px)}
-.visit .ph{overflow:hidden;border-radius:2px}
-.visit .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.visit dl{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:10px 24px;padding-top:18px;border-top:2px solid var(--ink)}
-.visit dt{color:var(--soft)}
-.visit .acts{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:26px}
-footer{border-top:1px solid var(--line);padding:30px var(--m) 60px;max-width:1280px;margin:0 auto;font-size:15px;color:var(--soft)}
+/* 游標：桌機才有，靠近影片和照片時變成圈 */
+.cur{position:fixed;left:0;top:0;z-index:80;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--ink);pointer-events:none;mix-blend-mode:difference;background:#fff;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),opacity .3s;opacity:0}
+.cur.on{opacity:1}
+.cur.big{width:64px;height:64px;margin:-32px 0 0 -32px}
 
-@media (max-width:860px){
-  header nav{display:none}
-  header .brand img:last-child{display:none}
-  header .btn{min-height:46px;padding:0 18px;font-size:16px}
-  .mega{font-size:17.5vw}
-  .plates span{letter-spacing:.3em}
-  .hero .pic{grid-column:1/-1;grid-row:5;margin-top:28px}
-  .hero .copy{grid-column:1/-1;grid-row:4;margin-top:28px}
-  .head,.svc,.qwrap,.why,.visit{grid-template-columns:1fr}
-  .svc .side{position:static}
+@media (max-width:900px){
+  .hd nav{display:none}
+  .hd .brand img:last-child{display:none}
+  .h-mask .desk{display:none}.h-mask .mob{display:inline}
+  .h-copy{grid-template-columns:1fr}
+  .h-copy .acts{justify-content:flex-start}
+  .h-top span:last-child{display:none}
+  .vow .g,.try .g,.book .top,.bk{grid-template-columns:1fr}
+  .vow .side,.bk .card{position:static}
+  .st{grid-template-columns:1fr;gap:18px}
+  .st figure{grid-column:1;grid-row:1}
+  .st .tx{grid-row:2}
   .q-ins{grid-template-columns:1fr}
-  .grid{columns:2;column-gap:10px}
+  .ft .cols{grid-template-columns:1fr 1fr}
+  .score>div{padding-right:12px}.score>div+div{padding-left:12px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style><style>@view-transition{navigation:auto}::view-transition-old(root){animation:.25s cubic-bezier(.4,0,1,1) both vt-out}::view-transition-new(root){animation:.45s cubic-bezier(.16,1,.3,1) both vt-in}@keyframes vt-out{to{opacity:0}}@keyframes vt-in{from{opacity:0;transform:translateY(10px)}}@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}</style>
+@media (max-width:900px){
+  @supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+    .st{align-content:start;align-items:start}
+    .st figure{aspect-ratio:4/3;max-height:none}
+    .st .no{display:none}
+    .p-head h2{font-size:30px}
+    .chip{height:auto}.chip .ph{flex:none;width:76vw;aspect-ratio:4/5}
+    .st h3{margin-top:8px;font-size:26px}
+    .st .say{font-size:18px;margin-top:8px}
+    .st p{font-size:16px;line-height:1.7}
+    .p-head .lead{display:none}
+    .p-rail{grid-template-columns:1fr 1fr 1.5fr 1fr}.p-rail span{font-size:13px;letter-spacing:0;white-space:nowrap}
+  }}
+}
+@media (max-width:520px){
+  .h-copy h1{font-size:26px}
+  .h-copy .acts .btn{flex:1;padding:0 14px;white-space:nowrap}
+  .score b{font-size:40px}
+  .score span{font-size:15px}
+  .info .pane{grid-template-columns:88px 1fr}.info img{width:88px}
+  .tones>label{display:inline-flex}
+  .tones{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .tones legend{grid-column:1/-1}
+  .tone{display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:84px;padding:8px 2px;border:1px solid var(--line);border-radius:2px;text-align:center}
+  .tone b{font-size:15px;letter-spacing:0}.tone small{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head><body>
-<header class="wrap">
-  <a class="brand" href="#top" aria-label="橙巖車體鍍膜 Cheyenne"><img src="img/own/mark.png" width="175" height="208" alt=""><img src="img/own/word.png" width="578" height="88" alt=""></a>
-  <nav aria-label="主選單"><a href="#svc">服務</a><a href="#works">作品</a><a href="#quote">估價</a><a href="#visit">時間地點</a></nav>
-  <a class="btn" href="https://line.me/R/ti/p/@cpc_artist" target="_blank" rel="noopener">加 LINE 詢問</a>
-</header>
+<div class="op" aria-hidden="true"><div class="in"><img src="img/own/logo.png" width="578" height="332" alt=""><div class="bar"><b></b></div><p class="pct num">000</p></div></div>
+
+<div class="hd" role="banner">
+  <a class="brand" href="#top" aria-label="橙巖車體鍍膜 Cheyenne，回到最上面"><img src="img/own/mark.png" width="175" height="208" alt=""><img src="img/own/word.png" width="578" height="88" alt=""></a>
+  <nav aria-label="主選單"><a href="#proc">施工</a><a href="#gal">色票</a><a href="#try">選色試穿</a><a href="#book">預約</a></nav>
+  <a class="btn" href="#book">預約估價</a>
+</div>
 
 <main id="top">
-<section class="hero" aria-labelledby="h1">
-  <p class="where"><span>台中南區・建國南路二段 205 號</span><span>週一到週六 9:00–18:00・週日公休</span></p>
-  <p class="mega lat" aria-hidden="true"><span>Che</span><span class="y">y</span><span>enne</span></p>
-  <p class="plates" aria-label="招牌上的三項"><span>長效鍍膜</span><span>拋光護理</span><span>車漆修復</span></p>
-  <figure class="pic">
-    <div class="ph" data-par><img src="img/own/store.webp" width="1477" height="1108" alt="橙巖的店面：黑色外牆上白色 Cheyenne 字和羚羊角圖騰，門口一整排竹子，右邊是橘紅色的門" fetchpriority="high"></div>
-    <figcaption class="cap">建國南路上的店面，認黑牆和橘紅色的門</figcaption>
-  </figure>
-  <div class="copy">
-    <h1 id="h1" data-lines>鍍膜、犀牛皮、改色膜<br>交給台中南區的橙巖</h1>
-    <p class="lead">車體鍍膜、TPU 犀牛皮、改色膜、拋光護理，也有洗車和內裝清潔。依車型與施工範圍報價，先選好項目，估價訊息一鍵傳到 LINE。</p>
-    <div class="acts"><a class="btn" href="#quote">開始估價</a><a class="plain num" href="tel:0966260940">0966-260-940</a></div>
-  </div>
-</section>
-
-<section class="wrap blk" id="svc" aria-labelledby="st">
-  <div class="head"><div><p class="kick">SERVICE</p><h2 id="st" data-lines>服務項目</h2></div><p>招牌上寫的三件事，加上包膜和洗車。每台車的車況、要包的範圍都不一樣，所以沒有固定價目，依車型與施工範圍報價。</p></div>
-  <div class="svc">
-    <div class="rows">
-      <div class="row"><b>01</b><h3>車體鍍膜</h3><p>9H 石墨烯鍍膜、頂級長效雙劑鍍膜。先把車漆洗乾淨、用拋光機修掉細紋，再上鍍膜。</p></div>
-      <div class="row"><b>02</b><h3>犀牛皮（TPU 包膜）</h3><p>透明、亮面、消光三種質感。可以全車包，也可以只包迎風面、引擎蓋或大燈。</p></div>
-      <div class="row"><b>03</b><h3>改色膜</h3><p>做過溢彩藍、邁阿密藍、櫻花粉、冰莓粉、經典高貴紅、水晶白、尊爵灰，也有改色犀牛皮。</p></div>
-      <div class="row"><b>04</b><h3>拋光護理・車漆修復</h3><p>鍍膜和包膜之前的底子。細紋、霧面、洗車紋先處理，膜和鍍膜才會漂亮。</p></div>
-      <div class="row"><b>05</b><h3>Cheyenne A+B 客製套餐</h3><p>依車況把鍍膜、包膜等項目搭成一組，適合想一次做好的車主。</p></div>
-      <div class="row"><b>06</b><h3>洗車・內裝清潔</h3><p>精緻洗車、內裝潔淨、外觀絲滑專案。Google 評論裡最多人提到的就是洗車。</p></div>
+<section class="hero" data-norv aria-labelledby="h1">
+  <div class="h-stage">
+    <div class="h-vid"><div class="zin" style="position:absolute;inset:0">
+      <video id="hv" muted loop playsinline autoplay preload="metadata" poster="img/own/v-hero-land.webp" aria-label="橙巖施工影片：Tesla Model Y 溢彩藍改色膜，霧面車身在燈下泛出淡淡的粉紫光">
+        <source src="img/own/v-hero-port.mp4" type="video/mp4" media="(orientation: portrait)">
+        <source src="img/own/v-hero-land.mp4" type="video/mp4">
+      </video>
+    </div></div>
+    <div class="h-shade"></div>
+    <svg class="h-mask" viewBox="0 0 1600 600" aria-hidden="true">
+      <defs>
+        <mask id="cut" maskUnits="userSpaceOnUse" x="-5000" y="-5000" width="12000" height="12000">
+          <rect x="-5000" y="-5000" width="12000" height="12000" fill="#fff"/>
+          <g class="desk"><text id="wd" x="800" y="352" text-anchor="middle" font-size="300" textLength="1520" lengthAdjust="spacingAndGlyphs">Che<tspan>y</tspan>enne</text></g>
+          <g class="mob"><text x="200" y="300" text-anchor="middle" font-size="190" textLength="372" lengthAdjust="spacingAndGlyphs">Chey</text><text x="200" y="462" text-anchor="middle" font-size="190" textLength="372" lengthAdjust="spacingAndGlyphs">enne</text></g>
+        </mask>
+      </defs>
+      <rect x="-5000" y="-5000" width="12000" height="12000" fill="#F7F4EF" mask="url(#cut)"/>
+      <g class="desk"><text x="800" y="352" text-anchor="middle" font-size="300" textLength="1520" lengthAdjust="spacingAndGlyphs" fill="none">Che<tspan fill="#D64A20">y</tspan>enne</text></g>
+      <g class="mob"><text x="200" y="300" text-anchor="middle" font-size="190" textLength="372" lengthAdjust="spacingAndGlyphs" fill="none">Che<tspan fill="#D64A20">y</tspan></text></g>
+    </svg>
+    <p class="h-top"><span>台中南區・建國南路二段 205 號</span><span>鍍膜 ／ 犀牛皮 ／ 改色膜</span></p>
+    <div class="h-copy">
+      <div>
+        <p class="name">橙巖車體鍍膜｜車體包膜</p>
+        <h1 id="h1">你在乎的愛車，<br>交給同樣在乎的橙巖<small>橙巖寫在施工影片裡的一句話。鍍膜、TPU 犀牛皮、改色膜，依車型與施工範圍報價。</small></h1>
+      </div>
+      <div class="acts"><a class="btn" href="#book">預約估價 <i>→</i></a><a class="btn ghost" href="#try">選色試穿</a></div>
     </div>
-    <figure class="side"><div class="ph" data-par><img src="img/own/w-focus-chevron.webp" width="1080" height="979" alt="鍍膜完成的深藍色 Ford Focus 引擎蓋，映著施工區的燈和牆上的橘色箭頭" loading="lazy"></div><figcaption class="cap">Ford Focus・9H 石墨烯鍍膜完成</figcaption></figure>
+    <span class="h-hint" aria-hidden="true"></span>
+    <p class="h-cap" aria-hidden="true"><b>Tesla Model Y<br>溢彩藍改色膜</b><span>影片：橙巖 Instagram</span></p>
   </div>
 </section>
 
-<section class="wrap blk" id="works" aria-labelledby="wt">
-  <div class="head"><div><p class="kick">WORKS</p><h2 id="wt" data-lines>做過的車</h2></div><p>照片取自橙巖 Instagram 的施工影片，說明照店家寫的車款和膜料。點照片可以放大。</p></div>
-  <div class="grid" data-zoom-group>
-    <figure><img src="img/own/w-718-front.webp" width="720" height="576" alt="冰莓粉色的 Porsche 718 車頭" loading="lazy"><figcaption><b>Porsche 718</b>・改色犀牛皮 冰莓粉</figcaption></figure>
-    <figure><img src="img/own/w-my-blue-door.webp" width="918" height="1600" alt="淺藍色改色膜的 Tesla Model Y 車門與隱藏式門把" loading="lazy"><figcaption><b>Tesla Model Y</b>・溢彩藍改色膜</figcaption></figure>
-    <figure><img src="img/own/w-gti-badge.webp" width="1080" height="1075" alt="粉色車身上的 VW 標誌和紅色 GTI 字樣" loading="lazy"><figcaption><b>VW Golf GTI</b>・櫻花粉改色膜</figcaption></figure>
-    <figure><img src="img/own/w-swift-lamp.webp" width="1059" height="1600" alt="淺綠色消光質感的 Suzuki Swift 車頭大燈" loading="lazy"><figcaption><b>Suzuki Swift Hybrid</b>・消光犀牛皮</figcaption></figure>
-    <figure><img src="img/own/w-golfr-red.webp" width="1080" height="806" alt="深紅色亮面的 VW Golf R 葉子板" loading="lazy"><figcaption><b>VW Golf R</b>・經典高貴紅改色膜</figcaption></figure>
-    <figure><img src="img/own/w-nx-roof.webp" width="1080" height="1517" alt="亮面黑色車頂映出施工區的格子燈" loading="lazy"><figcaption><b>Lexus NX200</b>・亮面犀牛皮</figcaption></figure>
-    <figure><img src="img/own/w-myg-mirror.webp" width="1080" height="1229" alt="消光灰的 Model Y 後照鏡" loading="lazy"><figcaption><b>Tesla Model Y</b>・消光犀牛皮</figcaption></figure>
-    <figure><img src="img/own/w-tig-wheel.webp" width="720" height="947" alt="灰色車身的 VW Tiguan R 輪框和藍色卡鉗" loading="lazy"><figcaption><b>VW Tiguan R</b>・尊爵灰改色膜</figcaption></figure>
-    <figure><img src="img/own/w-330t-film.webp" width="720" height="563" alt="技師用熱風槍貼邁阿密藍改色膜" loading="lazy"><figcaption><b>BMW 330T</b>・邁阿密藍改色膜施工中</figcaption></figure>
-    <figure><img src="img/own/w-glc-mirror.webp" width="1080" height="1133" alt="Benz GLC300 黑色亮面後照鏡和白色車身" loading="lazy"><figcaption><b>Benz GLC300</b>・水晶白改色犀牛皮</figcaption></figure>
-    <figure><img src="img/own/w-my-ppf.webp" width="1080" height="979" alt="技師揭開白色車身上的透明犀牛皮" loading="lazy"><figcaption><b>Tesla Model Y</b>・透明犀牛皮施工中</figcaption></figure>
-    <figure><img src="img/own/w-focus-polish.webp" width="540" height="403" alt="技師用拋光機處理深藍色引擎蓋" loading="lazy"><figcaption><b>Ford Focus</b>・鍍膜前先拋光</figcaption></figure>
-  </div>
-</section>
-
-<section class="quote" id="quote" aria-labelledby="qt">
-  <div class="wrap qwrap">
-    <div class="intro"><p class="kick">ESTIMATE</p><h2 id="qt" data-lines>線上估價</h2><p>選想做的項目、車型和車況，下面會自動寫好一段訊息。按「開 LINE 傳給店家」，在聊天室貼上就能送出，店家看車款回覆大概的價格。</p></div>
-    <form class="q" data-quote></form>
-  </div>
-</section>
-
-<section class="wrap blk" id="why" aria-labelledby="yt">
-  <div class="head"><div><p class="kick">WHY</p><h2 id="yt" data-lines>為什麼選橙巖</h2></div><p>只寫查得到的事：Google 地圖的分數和評論、店家自己公開的做法。</p></div>
-  <div class="why">
-    <div class="score">
-      <p class="big num">5.0<small>／ 5</small></p>
-      <p>Google 地圖評分（2026-12 查）</p>
-      <div class="cnt"><div><b class="num"><i data-count>202</i></b><span>則評論</span></div><div><b class="num"><i data-count>653</i></b><span>張相片</span></div></div>
+<section class="vow" aria-labelledby="vt">
+  <div class="wrap g">
+    <div class="side">
+      <p class="kick">Five Commitments</p>
+      <h2 id="vt" data-lines>店家寫的<br>五個堅持</h2>
+      <p class="lead">橙巖在 Instagram 上寫的做事方式。下面的分數和評論數，是 2026 年 12 月在 Google 地圖查的。</p>
     </div>
-    <ul class="facts">
-      <li><b>膜料和施工部位會講清楚</b><span>評論裡車主常提到，老闆會把膜料差別和要包的部位一項一項說明。</span></li>
-      <li><b>交車有接送</b><span>評論裡車主提到交車時有接送。</span></li>
-      <li><b>休息室舒服</b><span>評論裡車主提到休息室環境舒適。</span></li>
-      <li><b>店家寫的五個堅持</b><span>傾聽訴求、專業建議、精湛工藝、實車展示、完善售後（橙巖 Instagram）。</span></li>
-    </ul>
+    <div>
+      <ol>
+        <li><b class="num">01</b><span>傾聽訴求</span><small>先聽你想要什麼效果、車平常怎麼開。</small></li>
+        <li><b class="num">02</b><span>專業建議</span><small>評論裡車主常提到，老闆會把膜料差別和要包的部位一項一項說明。</small></li>
+        <li><b class="num">03</b><span>精湛工藝</span><small>拋光修傷、手工貼膜收邊，鍍膜不放過任何一處鈑件轉折。</small></li>
+        <li><b class="num">04</b><span>實車展示</span><small>在燈棚下看實車，膜料的顏色和光澤看得清楚。</small></li>
+        <li><b class="num">05</b><span>完善售後</span><small>評論裡車主提到交車有接送，休息室環境舒適。</small></li>
+      </ol>
+      <div class="score">
+        <div><b class="num">5.0</b><span>Google 地圖評分</span></div>
+        <div><b class="num" data-count>202</b><span>則評論</span></div>
+        <div><b class="num" data-count>653</b><span>張相片</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="wrap blk visit" id="visit" aria-labelledby="vt">
-  <div class="ph" data-par><img src="img/own/bay-front.webp" width="1080" height="1459" alt="橙巖施工區：天花板一格一格的燈，牆上寫著車輛完工 服務不掉鍊，前面停著一台白色休旅車" loading="lazy"></div>
-  <div>
-    <p class="kick">VISIT</p>
-    <h2 id="vt" data-lines>時間地點</h2>
-    <dl>
-      <dt>地址</dt><dd>台中市南區建國南路二段 205 號</dd>
-      <dt>時間</dt><dd>週一到週六 9:00–18:00<br>（13:00–14:00 午休）・週日公休</dd>
-      <dt>電話</dt><dd class="num"><a href="tel:0966260940">0966-260-940</a></dd>
-      <dt>LINE</dt><dd>@cpc_artist</dd>
-      <dt>IG</dt><dd><a href="https://www.instagram.com/cpc_carartist/" target="_blank" rel="noopener">@cpc_carartist</a></dd>
-    </dl>
-    <div class="acts"><a class="btn" href="https://line.me/R/ti/p/@cpc_artist" target="_blank" rel="noopener">加 LINE 詢問</a><a class="plain" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%A9%99%E5%B7%96%E8%BB%8A%E9%AB%94%E9%8D%8D%E8%86%9C+%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BB%BA%E5%9C%8B%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5205%E8%99%9F" target="_blank" rel="noopener">Google 地圖導航</a></div>
+<section class="proc" id="proc" data-norv aria-labelledby="pt">
+  <div class="p-stage">
+    <div class="wrap">
+      <div class="p-head"><div><p class="kick">From Arrival to Handover</p><h2 id="pt">一台車，從進店到交車</h2></div><p class="lead">四段影片都是橙巖自己拍的施工過程。</p></div>
+      <ol class="p-steps">
+        <li class="st">
+          <figure data-cur><video muted loop playsinline preload="metadata" poster="img/own/v-step1.webp" aria-label="VW Tiguan R 清潔後的輪框、藍色卡鉗和內裝"><source src="img/own/v-step1.mp4" type="video/mp4"></video><figcaption>VW Tiguan R・車內外深度清潔</figcaption></figure>
+          <div class="tx"><p class="no num" aria-hidden="true">01</p><h3><small>Wash</small>洗車・清潔</h3><p class="say">先洗車，再做車內外深度清潔。</p><p>開工前先聽你想要的效果，把膜料差別和施工部位一項一項講清楚。這是評論裡車主最常提到的事。</p></div>
+        </li>
+        <li class="st">
+          <figure data-cur><video muted loop playsinline preload="metadata" poster="img/own/v-step2.webp" aria-label="技師拿拋光機處理 Ford Focus 的車頭和大燈周圍"><source src="img/own/v-step2.mp4" type="video/mp4"></video><figcaption>Ford Focus・鍍膜前先拋光</figcaption></figure>
+          <div class="tx"><p class="no num" aria-hidden="true">02</p><h3><small>Polish</small>拋光修復</h3><p class="say">用拋光機修掉細紋，把底子整理好。</p><p>細紋、霧面、洗車紋先處理。底子漂亮，鍍膜和包膜上去才會漂亮。</p></div>
+        </li>
+        <li class="st">
+          <figure data-cur><video muted loop playsinline preload="metadata" poster="img/own/v-step3.webp" aria-label="技師在 Tesla Model Y 上手工貼改色膜和犀牛皮、用刮板推平"><source src="img/own/v-step3.mp4" type="video/mp4"></video><figcaption>Tesla Model Y・改色膜與犀牛皮施工</figcaption></figure>
+          <div class="tx"><p class="no num" aria-hidden="true">03</p><h3><small>Coat &amp; Wrap</small>鍍膜／包膜</h3><p class="say">手工貼覆，一片一片收邊。</p><p>9H 石墨烯鍍膜、頂級長效雙劑鍍膜；TPU 犀牛皮有透明、亮面、消光；也做改色膜和改色犀牛皮。</p></div>
+        </li>
+        <li class="st">
+          <figure data-cur><video muted loop playsinline preload="metadata" poster="img/own/v-step4.webp" aria-label="櫻花粉 VW Golf GTI 和白色 Tesla Model Y 停在格子燈棚下"><source src="img/own/v-step4.mp4" type="video/mp4"></video><figcaption>VW Golf GTI 櫻花粉・Tesla Model Y 交車前</figcaption></figure>
+          <div class="tx"><p class="no num" aria-hidden="true">04</p><h3><small>Handover</small>交車</h3><p class="say">在燈棚下看實車，再交到你手上。</p><p>店家寫的「實車展示、完善售後」。評論裡車主提到交車有接送。</p></div>
+        </li>
+      </ol>
+      <div class="p-rail" aria-hidden="true"><span>01 洗車</span><span>02 拋光</span><span>03 鍍膜・包膜</span><span>04 交車</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gal" id="gal" data-norv aria-labelledby="gt">
+  <div class="g-stage">
+    <div class="g-track">
+      <div class="g-intro"><p class="kick">Colour Gallery</p><h2 id="gt">膜料色票長廊</h2><p class="lead">橙巖做過的顏色，每一色配那台車的真實畫面（取自店家 IG 影片）。色塊是從畫面取的顏色，實際請到店看膜料樣本。</p></div>
+      <article class="chip" style="--t:#9DB8C8"><div class="ph"><img src="img/own/c-myblue.webp" width="880" height="1100" alt="溢彩藍改色膜的 Tesla Model Y 隱藏式門把，霧面車身泛著粉紫光" loading="lazy"><span class="sw"><i></i>#9DB8C8</span></div><div class="meta"><b class="num">01</b><h3>溢彩藍</h3><span>Tesla Model Y・改色膜</span><a class="link" href="#try" data-tone="blue">試穿這個顏色</a></div></article>
+      <article class="chip" style="--t:#2E9AD3"><div class="ph"><img src="img/own/w-330t-film.webp" width="720" height="563" alt="技師用熱風槍在 BMW 330T 上貼邁阿密藍改色膜" loading="lazy"><span class="sw"><i></i>#2E9AD3</span></div><div class="meta"><b class="num">02</b><h3>邁阿密藍</h3><span>BMW 330T・改色膜</span><a class="link" href="#try" data-tone="miami">試穿這個顏色</a></div></article>
+      <article class="chip" style="--t:#D6AFC2"><div class="ph"><img src="img/own/c-gti.webp" width="880" height="1100" alt="櫻花粉改色膜的 VW Golf GTI 車頭" loading="lazy"><span class="sw"><i></i>#D6AFC2</span></div><div class="meta"><b class="num">03</b><h3>櫻花粉</h3><span>VW Golf GTI・改色膜</span><a class="link" href="#try" data-tone="sakura">試穿這個顏色</a></div></article>
+      <article class="chip" style="--t:#A68B92"><div class="ph"><img src="img/own/c-718.webp" width="880" height="1100" alt="冰莓粉改色犀牛皮的 Porsche 718 側面，停在施工區" loading="lazy"><span class="sw"><i></i>#A68B92</span></div><div class="meta"><b class="num">04</b><h3>冰莓粉</h3><span>Porsche 718・改色犀牛皮</span><a class="link" href="#try" data-tone="berry">試穿這個顏色</a></div></article>
+      <article class="chip" style="--t:#A3161F"><div class="ph"><img src="img/own/w-golfr-red.webp" width="1080" height="806" alt="經典高貴紅改色膜的 VW Golf R 葉子板" loading="lazy"><span class="sw"><i></i>#A3161F</span></div><div class="meta"><b class="num">05</b><h3>經典高貴紅</h3><span>VW Golf R・改色膜</span><a class="link" href="#try" data-tone="red">試穿這個顏色</a></div></article>
+      <article class="chip" style="--t:#8E8D90"><div class="ph"><img src="img/own/c-tig.webp" width="880" height="1100" alt="尊爵灰改色膜的 VW Tiguan R 車頭" loading="lazy"><span class="sw"><i></i>#8E8D90</span></div><div class="meta"><b class="num">06</b><h3>尊爵灰</h3><span>VW Tiguan R・改色膜</span><a class="link" href="#try" data-tone="grey">試穿這個顏色</a></div></article>
+      <article class="chip" style="--t:#F1F0EC"><div class="ph"><img src="img/own/w-glc-mirror.webp" width="1080" height="1133" alt="水晶白改色犀牛皮的 Benz GLC300，黑色亮面後照鏡映著燈" loading="lazy"><span class="sw"><i></i>#F1F0EC</span></div><div class="meta"><b class="num">07</b><h3>水晶白</h3><span>Benz GLC300・改色犀牛皮</span><a class="link" href="#try" data-tone="white">試穿這個顏色</a></div></article>
+      <div class="g-end"><p>想看自己的車<br>換上哪一色？</p><a class="btn" href="#try">到選色試穿 <i>→</i></a></div>
+    </div>
+    <div class="g-bar" aria-hidden="true"><b></b></div>
+  </div>
+</section>
+
+<section class="try" id="try" aria-labelledby="tt">
+  <div class="wrap g">
+    <div>
+      <p class="kick">Try a Colour</p>
+      <h2 id="tt" data-lines>選色試穿</h2>
+      <p class="lead" style="margin-top:16px">選一個橙巖做過的顏色，車身會即時換上去。喜歡就一鍵放進估價訊息。</p>
+      <fieldset class="tones">
+        <legend>膜料顏色</legend>
+        <label class="tone" style="--t:#9DB8C8"><input type="radio" name="tone" value="blue" checked><i></i><b>溢彩藍</b><small>霧面帶幻彩</small></label>
+        <label class="tone" style="--t:#2E9AD3"><input type="radio" name="tone" value="miami"><i></i><b>邁阿密藍</b><small>亮面</small></label>
+        <label class="tone" style="--t:#D6AFC2"><input type="radio" name="tone" value="sakura"><i></i><b>櫻花粉</b><small>亮面</small></label>
+        <label class="tone" style="--t:#A68B92"><input type="radio" name="tone" value="berry"><i></i><b>冰莓粉</b><small>亮面</small></label>
+        <label class="tone" style="--t:#A3161F"><input type="radio" name="tone" value="red"><i></i><b>經典高貴紅</b><small>亮面</small></label>
+        <label class="tone" style="--t:#8E8D90"><input type="radio" name="tone" value="grey"><i></i><b>尊爵灰</b><small>絲綢霧面</small></label>
+        <label class="tone" style="--t:#F1F0EC"><input type="radio" name="tone" value="white"><i></i><b>水晶白</b><small>亮面</small></label>
+      </fieldset>
+    </div>
+    <div>
+      <div class="stagecar" data-cur>
+        <span class="lab" aria-hidden="true">CHEYENNE STUDIO</span>
+        <svg class="car" viewBox="0 0 1000 400" role="img" aria-label="一台跑車的側面輪廓，車身換上選的膜料顏色">
+          <defs>
+            <clipPath id="body"><path id="bp" d="M62 262C58 236 70 214 104 206C170 192 250 182 322 176C372 140 432 108 512 100C600 94 668 104 726 134C790 158 872 170 930 182C952 188 960 214 954 246C950 268 940 284 914 288L841 288A66 66 0 0 0 709 288L296 288A66 66 0 0 0 164 288L92 288C74 286 64 278 62 262Z"/></clipPath>
+            <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".38" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#000" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/></linearGradient>
+            <linearGradient id="grd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".38"/><stop offset="1" stop-color="#000" stop-opacity=".05"/></linearGradient>
+            <linearGradient id="irg" x1="0" y1="0" x2="1" y2=".3"><stop offset=".1" stop-color="#F3B8E0"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#B9A8F2"/></linearGradient>
+            <linearGradient id="swp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            <radialGradient id="rim" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#E9EAEC"/><stop offset=".7" stop-color="#9A9DA3"/><stop offset="1" stop-color="#55585E"/></radialGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4249"/><stop offset="1" stop-color="#14181B"/></linearGradient>
+            <filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="7"/></filter>
+            <filter id="sh" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="9"/></filter>
+            <g id="wheel"><circle r="61" fill="#17181B"/><circle r="58" fill="none" stroke="#2A2C30" stroke-width="3"/><circle r="45" fill="url(#rim)"/><path d="M-20 -30A36 36 0 0 1 22 -30L16 -20A26 26 0 0 0 -14 -20Z" fill="#D64A20"/><g fill="#2B2E33"><circle r="34" fill="none" stroke="#2B2E33" stroke-width="2"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z" transform="rotate(72)"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z" transform="rotate(144)"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z" transform="rotate(216)"/><path d="M-4 -40L4 -40L5 -10L-5 -10Z" transform="rotate(288)"/></g><circle r="11" fill="#C9CBCF"/><circle r="5" fill="#2B2E33"/></g>
+          </defs>
+          <ellipse cx="510" cy="340" rx="440" ry="16" fill="#000" opacity=".32" filter="url(#sh)"/>
+          <g clip-path="url(#body)">
+            <rect class="paint" x="0" y="80" width="1000" height="230"/>
+            <rect class="iri" x="0" y="80" width="1000" height="230" fill="url(#irg)"/>
+            <g class="gl">
+              <rect x="0" y="80" width="1000" height="150" fill="url(#sky)" opacity=".55"/>
+              <g fill="#fff" opacity=".9"><rect x="420" y="98" width="56" height="9" rx="2"/><rect x="490" y="96" width="56" height="9" rx="2"/><rect x="560" y="97" width="56" height="9" rx="2"/><rect x="630" y="102" width="46" height="8" rx="2"/><rect x="150" y="190" width="60" height="6" rx="2"/><rect x="224" y="186" width="60" height="6" rx="2"/></g>
+              <rect x="0" y="232" width="1000" height="80" fill="url(#grd)"/>
+              <path d="M110 214C300 198 600 186 932 194" stroke="#fff" stroke-width="3" fill="none" opacity=".9"/>
+            </g>
+            <rect width="1000" height="400" fill="url(#shade)"/>
+            <rect class="sweep" x="0" y="60" width="220" height="280" fill="url(#swp)" opacity=".9"/>
+          </g>
+          <path d="M352 178C400 144 450 118 516 112C596 107 654 116 708 140C716 144 716 152 706 154C600 162 470 170 352 178Z" fill="url(#glass)"/>
+          <path d="M380 170C430 140 470 126 520 122L500 166Z" fill="#fff" opacity=".12"/>
+          <path class="paint" d="M556 109L570 109L560 162L546 163Z"/>
+          <g fill="none" stroke="#000" stroke-opacity=".28" stroke-width="1.6"><path d="M352 180C356 226 360 258 364 286"/><path d="M606 160C612 206 616 248 618 286"/></g>
+          <rect x="560" y="196" width="40" height="6" rx="3" fill="#1b1c1e" opacity=".75"/>
+          <path d="M76 222C100 210 140 204 172 203C152 216 112 228 80 233Z" fill="#F4F3EF"/><path d="M90 224C112 216 134 212 154 210" stroke="#D64A20" stroke-width="0" fill="none"/>
+          <path d="M928 194C944 197 952 204 955 214L898 216C908 206 918 198 928 194Z" fill="#7E1712"/>
+          <path d="M300 288L706 288L698 278L308 278Z" fill="#000" opacity=".3"/><path d="M158 290A72 72 0 0 1 302 290Z" fill="#141518"/><path d="M703 290A72 72 0 0 1 847 290Z" fill="#141518"/>
+          <use href="#wheel" x="230" y="290"/><use href="#wheel" x="775" y="290"/>
+        </svg>
+      </div>
+      <div class="info" aria-live="polite">
+        <div class="pane" data-tone="blue"><img src="img/own/c-myblue.webp" width="880" height="1100" alt="" loading="lazy"><div><h3>溢彩藍</h3><p>做過的車：Tesla Model Y（改色膜）</p><p class="hex num">取樣 #9DB8C8・霧面帶幻彩</p><button class="btn" type="button" data-msg="我想做溢彩藍改色膜（看過你們做的 Tesla Model Y）">把「我想做溢彩藍改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="miami"><img src="img/own/w-330t-film.webp" width="720" height="563" alt="" loading="lazy"><div><h3>邁阿密藍</h3><p>做過的車：BMW 330T（改色膜）</p><p class="hex num">取樣 #2E9AD3・亮面</p><button class="btn" type="button" data-msg="我想做邁阿密藍改色膜（看過你們做的 BMW 330T）">把「我想做邁阿密藍改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="sakura"><img src="img/own/c-gti.webp" width="880" height="1100" alt="" loading="lazy"><div><h3>櫻花粉</h3><p>做過的車：VW Golf GTI（改色膜）</p><p class="hex num">取樣 #D6AFC2・亮面</p><button class="btn" type="button" data-msg="我想做櫻花粉改色膜（看過你們做的 VW Golf GTI）">把「我想做櫻花粉改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="berry"><img src="img/own/c-718.webp" width="880" height="1100" alt="" loading="lazy"><div><h3>冰莓粉</h3><p>做過的車：Porsche 718（改色犀牛皮）</p><p class="hex num">取樣 #A68B92・亮面</p><button class="btn" type="button" data-msg="我想做冰莓粉改色犀牛皮（看過你們做的 Porsche 718）">把「我想做冰莓粉改色犀牛皮」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="red"><img src="img/own/w-golfr-red.webp" width="1080" height="806" alt="" loading="lazy"><div><h3>經典高貴紅</h3><p>做過的車：VW Golf R（改色膜）</p><p class="hex num">取樣 #A3161F・亮面</p><button class="btn" type="button" data-msg="我想做經典高貴紅改色膜（看過你們做的 VW Golf R）">把「我想做經典高貴紅改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="grey"><img src="img/own/c-tig.webp" width="880" height="1100" alt="" loading="lazy"><div><h3>尊爵灰</h3><p>做過的車：VW Tiguan R（改色膜）</p><p class="hex num">取樣 #8E8D90・絲綢霧面</p><button class="btn" type="button" data-msg="我想做尊爵灰改色膜（看過你們做的 VW Tiguan R）">把「我想做尊爵灰改色膜」放進估價訊息</button></div></div>
+        <div class="pane" data-tone="white"><img src="img/own/w-glc-mirror.webp" width="1080" height="1133" alt="" loading="lazy"><div><h3>水晶白</h3><p>做過的車：Benz GLC300（改色犀牛皮）</p><p class="hex num">取樣 #F1F0EC・亮面</p><button class="btn" type="button" data-msg="我想做水晶白改色犀牛皮（看過你們做的 Benz GLC300）">把「我想做水晶白改色犀牛皮」放進估價訊息</button></div></div>
+      </div>
+      <p class="try-tip" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+<style>
+/* 選色：沒有 JS 也能換色（radio＋:has） */
+.try{--c:#9DB8C8;--gloss:.32;--iri:.85;--blur:url(#soft)}
+.try:has([value=miami]:checked){--c:#2E9AD3;--gloss:1;--iri:0;--blur:none}
+.try:has([value=sakura]:checked){--c:#D6AFC2;--gloss:1;--iri:0;--blur:none}
+.try:has([value=berry]:checked){--c:#A68B92;--gloss:1;--iri:.25;--blur:none}
+.try:has([value=red]:checked){--c:#A3161F;--gloss:1;--iri:0;--blur:none}
+.try:has([value=grey]:checked){--c:#8E8D90;--gloss:.38;--iri:0;--blur:url(#soft)}
+.try:has([value=white]:checked){--c:#F1F0EC;--gloss:.7;--iri:0;--blur:none}
+.try:has([value=blue]:checked) .pane[data-tone=blue],.try:has([value=miami]:checked) .pane[data-tone=miami],.try:has([value=sakura]:checked) .pane[data-tone=sakura],.try:has([value=berry]:checked) .pane[data-tone=berry],.try:has([value=red]:checked) .pane[data-tone=red],.try:has([value=grey]:checked) .pane[data-tone=grey],.try:has([value=white]:checked) .pane[data-tone=white]{display:grid}
+.car .gl{filter:var(--blur)}
+</style>
+
+<section class="book" id="book" aria-labelledby="bt">
+  <div class="wrap">
+    <div class="top"><div><p class="kick">Book an Estimate</p><h2 id="bt" data-lines>預約估價</h2></div><p class="lead">沒有固定價目，依車型與施工範圍報價。選項目、寫車款，下面會自動寫好一段訊息；按「開 LINE 傳給店家」，在聊天室貼上就能送出。</p></div>
+    <div class="bk">
+      <div class="card">
+        <div class="ph" data-par><img src="img/own/bay-front.webp" width="1080" height="1459" alt="橙巖施工區：天花板一格一格的燈，牆上寫著車輛完工 服務不掉鍊，前面停著一台白色休旅車" loading="lazy"></div>
+        <dl>
+          <dt>地址</dt><dd>台中市南區建國南路二段 205 號</dd>
+          <dt>時間</dt><dd>週一到週六 9:00–18:00<br>（13:00–14:00 午休）・週日公休</dd>
+          <dt>LINE</dt><dd>@cpc_artist</dd>
+          <dt>IG</dt><dd><a href="https://www.instagram.com/cpc_carartist/" target="_blank" rel="noopener">@cpc_carartist</a></dd>
+          <dt>電話</dt><dd><a class="tel num" href="tel:0966260940">0966-260-940</a></dd>
+        </dl>
+        <div class="acts"><a class="btn" href="https://line.me/R/ti/p/@cpc_artist" target="_blank" rel="noopener">加 LINE 詢問</a><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%A9%99%E5%B7%96%E8%BB%8A%E9%AB%94%E9%8D%8D%E8%86%9C+%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BB%BA%E5%9C%8B%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5205%E8%99%9F" target="_blank" rel="noopener">Google 地圖導航</a></div>
+      </div>
+      <div id="quote"><form class="q" data-quote><noscript><p class="noscript">估價表單需要開啟 JavaScript。也可以直接 <a href="https://line.me/R/ti/p/@cpc_artist">加 LINE @cpc_artist</a> 或打 0966-260-940 詢問。</p></noscript></form></div>
+    </div>
   </div>
 </section>
 </main>
 
-<footer>本頁為網站提案示範，非橙巖官方網站。照片取自橙巖的 Google 地圖與 Instagram 公開內容；評分與評論數為 2026 年 12 月查詢。</footer>
+<footer class="ft">
+  <div class="wrap cols">
+    <div><h4>Studio</h4><p>橙巖車體鍍膜｜車體包膜<br>台中市南區建國南路二段 205 號</p></div>
+    <div><h4>Hours</h4><p>週一到週六 9:00–18:00<br>13:00–14:00 午休・週日公休</p></div>
+    <div><h4>Contact</h4><a class="num" href="tel:0966260940">0966-260-940</a><br><a href="https://line.me/R/ti/p/@cpc_artist" target="_blank" rel="noopener">LINE @cpc_artist</a></div>
+    <div><h4>Follow</h4><a href="https://www.instagram.com/cpc_carartist/" target="_blank" rel="noopener">Instagram @cpc_carartist</a></div>
+  </div>
+  <div class="wrap fine"><span>本頁為網站提案示範，非橙巖官方網站。影片與照片取自橙巖的 Instagram 與 Google 地圖公開內容；評分與評論數為 2026 年 12 月查詢。</span><a href="#top">回到最上面 ↑</a></div>
+  <svg class="word" viewBox="0 0 1600 300" aria-hidden="true"><text x="800" y="296" text-anchor="middle" font-size="380" textLength="1560" lengthAdjust="spacingAndGlyphs">Che<tspan fill="#D64A20">y</tspan>enne</text></svg>
+</footer>
+<div class="cur" aria-hidden="true"></div>
 
 <script src="switch.js"></script>
 <script src="lux.js"></script>
 <script src="quote.js"></script>
+<script>
+{
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const root=document.documentElement,hv=document.getElementById('hv');
+  // 最上面那條「換風格」列的高度：頁首先排在它下面，捲動後貼齊畫面頂端
+  const sbar=document.body.firstElementChild&&document.body.firstElementChild.tagName==='NAV'?document.body.firstElementChild:null;
+  const bh=sbar?sbar.offsetHeight:0;root.style.setProperty('--bar0',bh+'px');
+  const setBar=()=>root.style.setProperty('--bar',Math.max(0,bh-scrollY)+'px');setBar();
+
+  // 直式螢幕用直式的首屏影片海報
+  const port=matchMedia('(orientation: portrait)').matches;
+  if(port)hv.poster='img/own/v-hero-port.webp';
+
+  // 減少動態：影片不自動播放，只留海報
+  const vids=[...document.querySelectorAll('video')];
+  if(RM){vids.forEach(v=>{v.removeAttribute('autoplay');v.pause()})}
+
+  // 開場：等首屏海報、影片可以播、字型載好（最多 1.5 秒），進度條跟著真的進度走
+  if(root.classList.contains('intro')){
+    sessionStorage.setItem('fl-seen','1');
+    const op=document.querySelector('.op'),bar=op.querySelector('.bar'),pct=op.querySelector('.pct');
+    const img=new Image();img.src=hv.poster;
+    const jobs=[img.decode().catch(()=>{}),
+      new Promise(r=>{if(hv.readyState>=3)r();hv.addEventListener('canplay',r,{once:true});hv.addEventListener('error',r,{once:true})}),
+      document.fonts.ready];
+    let done=0;const set=k=>{bar.style.setProperty('--k',k);pct.textContent=String(Math.round(k*100)).padStart(3,'0')};
+    jobs.forEach(p=>p.then(()=>set(++done/jobs.length)));
+    const t0=performance.now();
+    Promise.race([Promise.all(jobs),new Promise(r=>setTimeout(r,1500))]).then(()=>{
+      set(1);
+      setTimeout(()=>{op.classList.add('out');root.classList.remove('intro');setTimeout(()=>op.remove(),1100)},Math.max(0,700-(performance.now()-t0))+250);
+    });
+  }
+
+  // 首屏字的放大中心：放在 h 的直筆上，字放大時影片填滿畫面
+  const wd=document.getElementById('wd');
+  const origin=()=>{try{
+    const mob=getComputedStyle(document.querySelector('.h-mask .mob')).display!=='none';
+    const t=mob?document.querySelector('.h-mask .mob text'):wd;
+    const b=t.getExtentOfChar(1),svg=document.querySelector('.h-mask'),m=t.getScreenCTM(),sm=svg.getScreenCTM();
+    const p=new DOMPoint(b.x+b.width*.2,b.y+b.height*.62).matrixTransform(m),r=svg.getBoundingClientRect();
+    svg.style.setProperty('--ox',(p.x-r.left)+'px');svg.style.setProperty('--oy',(p.y-r.top)+'px');
+  }catch(e){}};
+  // 遮罩要在影片上方：依畫面比例決定 viewBox，讓字寬約佔九成、位置偏上
+  const fit=()=>{
+    const svg=document.querySelector('.h-mask'),w=innerWidth,h=document.querySelector('.h-stage').clientHeight;
+    const mob=w<=900;
+    if(mob){const vw=400/0.9,vh=vw*h/w;svg.setAttribute('viewBox',`${200-vw/2} ${380-vh*.47} ${vw} ${vh}`)}
+    else{const vw=1600/0.94,vh=vw*h/w;svg.setAttribute('viewBox',`${800-vw/2} ${262-vh*.44} ${vw} ${vh}`)}
+    svg.setAttribute('preserveAspectRatio','none');
+    origin();
+  };
+  fit();document.fonts.ready.then(fit);addEventListener('resize',fit);
+
+  // 頁首：離開首屏後加底色；往下捲收起、往上捲出現
+  const hd=document.querySelector('.hd');let ly=scrollY,tk=0;
+  const onScroll=()=>{tk=0;const y=scrollY;setBar();hd.classList.toggle('solid',y>40);hd.classList.toggle('hide',y>innerHeight*.6&&y>ly+2);if(y<ly-2)hd.classList.remove('hide');ly=y;stepPlay()};
+  addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(onScroll)},{passive:true});
+
+  // 施工場景：只播目前那一段影片，其他暫停（省電）
+  const proc=document.getElementById('proc'),sv=[...proc.querySelectorAll('video')];
+  const pinned=()=>getComputedStyle(proc.querySelector('.st')).position==='absolute';
+  let cur=-1;
+  function stepPlay(){
+    if(RM)return;
+    const r=proc.getBoundingClientRect();
+    if(r.bottom<0||r.top>innerHeight){if(cur!==-1){sv.forEach(v=>v.pause());cur=-1}return}
+    let k;
+    if(pinned()){const p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));k=Math.min(3,Math.floor(p/0.25+0.25))}
+    else{k=sv.findIndex(v=>{const b=v.getBoundingClientRect();return b.bottom>innerHeight*.2&&b.top<innerHeight*.8});if(k<0)k=0}
+    if(k===cur)return;cur=k;
+    sv.forEach((v,i)=>{if(i===k){v.play().catch(()=>{})}else v.pause()});
+  }
+  stepPlay();
+
+  // 首屏影片離開畫面就暫停
+  if(!RM)new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()})).observe(hv);
+
+  // 選色試穿：換色時一道光掃過車身；長廊的「試穿這個顏色」直接選好
+  const car=document.querySelector('.car'),tip=document.querySelector('.try-tip');
+  document.querySelectorAll('[name=tone]').forEach(r=>r.addEventListener('change',()=>{if(RM)return;car.classList.remove('go');void car.getBoundingClientRect();car.classList.add('go')}));
+  document.querySelectorAll('a[data-tone]').forEach(a=>a.addEventListener('click',()=>{const r=document.querySelector(`[name=tone][value=${a.dataset.tone}]`);r.checked=true;r.dispatchEvent(new Event('change'))}));
+  document.querySelectorAll('.pane .btn').forEach(b=>b.addEventListener('click',()=>{
+    const f=document.querySelector('[data-quote]');if(!f||!f.note)return;
+    const s=f.querySelector('[name=svc][value="改色膜"]');if(s)s.checked=true;
+    f.note.value=b.dataset.msg;f.dispatchEvent(new Event('input',{bubbles:true}));
+    tip.textContent='已放進估價訊息，往下填車款就好';
+    document.getElementById('book').scrollIntoView({behavior:RM?'auto':'smooth'});
+    setTimeout(()=>f.model.focus({preventScroll:true}),RM?0:900);
+  }));
+
+  // 游標：桌機才有，指到影片和照片時放大成圈
+  if(FINE&&!RM){
+    const c=document.querySelector('.cur');let x=-99,y=-99,cx=-99,cy=-99,raf=0;
+    const loop=()=>{cx+=(x-cx)*.22;cy+=(y-cy)*.22;c.style.transform=`translate(${cx}px,${cy}px)`;raf=Math.abs(x-cx)+Math.abs(y-cy)>.3?requestAnimationFrame(loop):0};
+    addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;c.classList.add('on');c.classList.toggle('big',!!e.target.closest('[data-cur],.chip .ph,.btn'));if(!raf)raf=requestAnimationFrame(loop)},{passive:true});
+    document.addEventListener('pointerleave',()=>c.classList.remove('on'));
+  }
+}
+</script>
 </body></html>
