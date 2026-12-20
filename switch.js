@@ -1,6 +1,6 @@
 // 換風格：五個頁面互相切換。放在頁面最上面一條細細的列，不浮在內容上。
 {
-  const S=[['index.html','招牌'],['s-door.html','橙門'],['s-film.html','膜料'],['s-bay.html','燈棚'],['s-sheet.html','估價單']];
+  const S=[['flagship.html','旗艦'],['index.html','招牌'],['s-door.html','橙門'],['s-film.html','膜料'],['s-bay.html','燈棚'],['s-sheet.html','估價單']];
   const here=(location.pathname.split('/').pop()||'index.html');
   const bar=document.createElement('nav');
   bar.setAttribute('aria-label','換風格');
@@ -18,7 +18,7 @@ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduc
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)show(e.target)}),{rootMargin:'0px 0px -6% 0px'});
   // 捲很快時 observer 可能漏掉：已經捲過的區塊直接顯示
   let tk=0;addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;document.querySelectorAll('.rv:not(.rv-in)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)show(el)})})},{passive:true});
-  document.querySelectorAll('main section').forEach(sec=>{
+  document.querySelectorAll('main section:not([data-norv])').forEach(sec=>{
     let k=[...sec.children];if(k.length===1)k=[...k[0].children];
     k.forEach((el,i)=>{if(el.getBoundingClientRect().top<innerHeight)return;el.classList.add('rv');el.style.transitionDelay=Math.min(i,3)*80+'ms';io.observe(el)});
   });
