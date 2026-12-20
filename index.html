@@ -550,6 +550,8 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
 .try:has([value=white]:checked){--c:#F1F0EC;--gloss:.7;--iri:0;--blur:none}
 .try:has([value=blue]:checked) .pane[data-tone=blue],.try:has([value=miami]:checked) .pane[data-tone=miami],.try:has([value=sakura]:checked) .pane[data-tone=sakura],.try:has([value=berry]:checked) .pane[data-tone=berry],.try:has([value=red]:checked) .pane[data-tone=red],.try:has([value=grey]:checked) .pane[data-tone=grey],.try:has([value=white]:checked) .pane[data-tone=white]{display:grid}
 .car .gl{filter:var(--blur)}
+/* 手機：換格改淡入、拿掉全螢幕顆粒層，減輕顯示負擔 */
+@media (pointer:coarse){@keyframes wipe{from{opacity:0}to{opacity:1}}}
 </style>
 
 <section class="book" id="book" aria-labelledby="bt">
@@ -585,7 +587,7 @@ h2{font:900 clamp(34px,4.6vw,72px)/1.18 var(--serif);letter-spacing:.04em}
 </footer>
 <div class="cur" aria-hidden="true"></div>
 
-<script src="lenis.min.js"></script><script src="smooth.js"></script>
+<script src="perf.js" defer></script><script src="lenis.min.js"></script><script src="smooth.js"></script>
 <script src="switch.js"></script>
 <script src="lux.js"></script>
 <script src="quote.js"></script>
