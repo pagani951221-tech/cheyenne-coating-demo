@@ -1,0 +1,5 @@
+字體：Noto Sans TC（SIL Open Font License 1.1，由 Google Fonts 載入）
+最上面貼膜的畫面：用 Blender 5.2（Cycles）自己建模、算圖，示意用。
+顏色照片、施工影片、店面照片、Cheyenne 字標：取自橙巖的 Google 地圖和 Instagram 公開內容（2026-12-20 擷取，保留浮水印），正式使用前要先得到店家同意。
+地址、時間、電話、LINE、評分：橙巖的 Google 地圖和 Instagram（2026 年 12 月查）。
+捲動平滑：Lenis（MIT）
